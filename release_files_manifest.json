@@ -26,7 +26,7 @@
     "docs/figures/training.svg": "ebb311d56a0de1209c610ad7e1c3e7ebb8b56acc71d24eaa6bacb9888f65ae53",
     "docs/RELEASE_NOTES.md": "484e0d3c56ac4b5d5d22b0d810a3d813f3e74d1c0db58690e7072c0c041e7704",
     "docs/REPRODUCIBILITY.md": "a90e77ceb546ddeb352943fb7344427f3f1ec718f9e28af42de275d6144ff30b",
-    "docs/VERIFICATION.md": "1f376c89fee32ca77fcf78cd6359d614e5e00b9a6c2b70aa89af02ddc009c333",
+    "docs/VERIFICATION.md": "0db1e33960b1c366f159240d85ab7f93ea61caa9965a6899fad7708e2dead060",
     "evaluation/development_comparison.json": "978dc1854b0e2dd8fee90e5687d33e9ade1cb120ed03207ed29e60a3a4c7bbcd",
     "evaluation/development_summary.csv": "7f4e34fc521aed45758aadfc2e5915b3662d8d69b5118374aad592a14a1109e5",
     "evaluation/final_results.json": "622bb67bd173a9e5e9c9e5d3319b713a9a3e18e343b03c3f48c3e962f8e1504f",
@@ -95,7 +95,7 @@
     "requirements.txt": "d2cc6601db21d266157bebcfb6fcbcc2747e00ffdbbe3c44e388a77b8246a2b2",
     "research/data_quality_decisions.json": "a8e8395c7452325cbec20889b10f6cd0c9365980b6633e44186f3b1d013f5dcf",
     "research/development.jsonl": "19dde0cec1b12a4d877d8638c8662589da316b7c94f834bd14c6e762f3959ba1",
-    "research/FINDINGS.md": "1c1ab516cbe5cce276d4bebe38b6185eff77bf999c776beb5fd39289dd03db9b",
+    "research/FINDINGS.md": "2f920f50b85ac89254693661d10ecdd1b52784a2eef56e6e40c27f3eecd16e0a",
     "research/heldout.jsonl": "7c55db8ce2fb2b9c975c5aa20e390c40b70a252d8f95246df8f574bfa79c4977",
     "research/near_pair_review.json": "5f19e3509cb7afab6c22cac28ffe786ccf1c66de3821a09fa1a077df01f662b2",
     "research/source_audit_reviews.json": "de0c2bae044f48bcff5b0f9b442b4dcce575d6fbd5c6ef0114f22e4517bd915a",
@@ -149,5 +149,5 @@
     "src/training/smoke.py": "42bc012f22c1c9fa3ba91977412d5afa9de1fa79ab7fba461dbc60f7285968b6",
     "src/workflow.py": "d895da2528c12c9da587d841011a57111ce59d0f4daf9ff353717c6d72d31df4"
   },
-  "scope": "Portable source, recorded evidence, protocols, configuration and attribution; no model payload or raw training data"
+  "scope": "Immutable source and original experimental evidence; no model payload, raw dataset, or mutable publication-verification reports"
 }

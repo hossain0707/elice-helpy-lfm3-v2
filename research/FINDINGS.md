@@ -1,4 +1,4 @@
-﻿# LFM3 V2 engineering findings
+# LFM3 V2 engineering findings
 
 ## Scope
 
@@ -38,4 +38,4 @@ Y02's editor hit the limit; the correct median-6 baseline was preserved. This is
 
 Retain the selected model and unchanged assessed Variant A. Preserve the editor as a measured exploration with negative results. No extra training, generations, generation-limit changes or new test sets were introduced during finalization. More concise complete outputs, quantity-interpretation checks and independently reviewed educational cases are future recommendations, not implemented improvements.
 
-The LFM license is custom; compatibility with the assessment's open-source requirement remains unresolved. Fresh default execution of the consolidated notebook, CPU/FP16 forward compatibility and full fresh training reconstruction are not claimed verified from static/CPU reporting checks. Publication does not imply assessment READY or production readiness.
+The LFM license is custom; compatibility with the assessment's open-source requirement remains unresolved. A clean default checkpoint-restore/reporting pass has now completed all 16 code cells on CUDA/BF16 with zero model forwards/generations and no training. CPU/FP16 forward compatibility and full fresh training reconstruction remain unverified. Publication does not imply assessment READY or production readiness.

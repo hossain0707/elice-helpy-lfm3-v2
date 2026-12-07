@@ -71,6 +71,15 @@ class ReleaseTests(unittest.TestCase):
    if '.git' in p.parts or '__pycache__' in p.parts or not p.is_file() or p.suffix not in ['.py','.json','.jsonl','.md','.ipynb','.txt','.lock','.yml']:continue
   text=p.read_text(encoding='utf-8');self.assertNotRegex(text,r'[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}');self.assertNotRegex(text,r'\(\d+\s+pts\)')
    for pattern in patterns:self.assertIsNone(re.search(pattern,text),str(p.relative_to(ROOT)))
+ def test_original_training_source_identity(self):
+  manifest=read_json(ROOT/'evidence/selected_checkpoint_original_manifest.json')
+  files={p.relative_to(ROOT).as_posix():file_hash(p) for name in ['training','data','evaluation'] for p in (ROOT/'src'/name).glob('*.py')}
+  self.assertEqual(digest(files),manifest['identity']['implementation'])
+ def test_actual_default_restore_verification(self):
+  p=ROOT/'evidence/default_execution_verification.json'
+  if not p.exists():self.skipTest('Release verification follows source foundation')
+  proof=read_json(p);self.assertEqual(proof['default_code_cells'],16);self.assertEqual(proof['cell_errors'],0)
+  self.assertEqual(proof['forward_calls'],0);self.assertEqual(proof['generate_calls'],0);self.assertFalse(proof['training']);self.assertTrue(proof['model_and_tokenizer_in_memory'])
  def test_public_notebook_if_present(self):
   p=ROOT/'Elice_Helpy_LFM3_V2_MD_NAJMUL_HOSSAIN.ipynb'
   if not p.exists():self.skipTest('Source foundation precedes the executed notebook commit')
