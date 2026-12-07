@@ -69,7 +69,7 @@ class ReleaseTests(unittest.TestCase):
   patterns=[r'hf_[A-Za-z0-9]{25,}',r'gh[pousr]_[A-Za-z0-9]{25,}',r'-----BEGIN (?:RSA |OPENSSH |EC )?PRIVATE KEY-----',r'https://[^\s/]+\.tunnel\.elice\.io',r'/home/[A-Za-z0-9_.-]+/',r'[A-Z]:\\Users\\[^\\\s]+']
   for p in ROOT.rglob('*'):
    if '.git' in p.parts or '__pycache__' in p.parts or not p.is_file() or p.suffix not in ['.py','.json','.jsonl','.md','.ipynb','.txt','.lock','.yml']:continue
-  text=p.read_text(encoding='utf-8');self.assertNotRegex(text,r'[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}');self.assertNotRegex(text,r'\(\d+\s+pts\)')
+   text=p.read_text(encoding='utf-8');self.assertNotRegex(text,r'[\w.+-]{1,128}@[\w.-]{1,128}\.[A-Za-z]{2,}') if '@' in text else None;self.assertNotRegex(text,r'\(\d+\s+pts\)')
    for pattern in patterns:self.assertIsNone(re.search(pattern,text),str(p.relative_to(ROOT)))
  def test_original_training_source_identity(self):
   manifest=read_json(ROOT/'evidence/selected_checkpoint_original_manifest.json')
@@ -86,6 +86,6 @@ class ReleaseTests(unittest.TestCase):
   n=nbformat.read(p,as_version=4);nbformat.validate(n)
   for c in n.cells:
    if c.cell_type=='code':ast.parse(c.source)
-  text=p.read_text(encoding='utf-8');self.assertNotRegex(text,r'[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}');self.assertNotRegex(text,r'\(\d+\s+pts\)')
+   text=p.read_text(encoding='utf-8');self.assertNotRegex(text,r'[\w.+-]{1,128}@[\w.-]{1,128}\.[A-Za-z]{2,}') if '@' in text else None;self.assertNotRegex(text,r'\(\d+\s+pts\)')
 
 if __name__=='__main__':unittest.main(verbosity=2)

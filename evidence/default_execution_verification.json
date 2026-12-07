@@ -1,0 +1,17 @@
+{
+  "default_code_cells": 16,
+  "cell_errors": 0,
+  "device": "cuda:0",
+  "dtype": "torch.bfloat16",
+  "model_class": "PeftModelForCausalLM",
+  "model_and_tokenizer_in_memory": true,
+  "agent_initialized": true,
+  "generate_calls": 0,
+  "forward_calls": 0,
+  "training": false,
+  "source_revision": "d7642aa8adc9ef959017da49d10cdea9fa723f86",
+  "weights_sha256": "b4e50fbf236c366eeefa25fe40d055adf8fcb3b9257077fa281a792e1b09fdee",
+  "recorded_metrics_recomputed": true,
+  "clean_kernel": true,
+  "scope": "Actual default checkpoint-restoration/reporting path; model generation and forwards blocked; all experimental answers are original recorded outputs."
+}
