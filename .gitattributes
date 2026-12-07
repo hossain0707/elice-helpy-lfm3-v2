@@ -1,0 +1,4 @@
+﻿# Preserve byte-level scientific evidence and manifest hashes across platforms.
+* -text
+*.png binary
+*.zip binary
