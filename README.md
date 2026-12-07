@@ -2,7 +2,7 @@
 
 Retention-aware language-model adaptation, bounded ReAct tool use and reproducible educational evaluation—with explicit measurement of regressions and unsuccessful experiments.
 
-[Model adapter](https://huggingface.co/hossain0909/Elice-Helpy-LFM3-1.7B-LoRA-V2) · [Notebook](Elice_Helpy_LFM3_V2_MD_NAJMUL_HOSSAIN.ipynb) · [Research findings](research/FINDINGS.md) · [Reproduction](docs/REPRODUCIBILITY.md) · [Evidence inventory](docs/ARTIFACTS.md)
+[Model adapter](https://huggingface.co/hossain0909/Elice-Helpy-LFM3-1.7B-LoRA-V2) · [Notebook](notebook/Elice_Helpy_LFM3_V2_MD_NAJMUL_HOSSAIN.ipynb) · [Research findings](research/FINDINGS.md) · [Reproduction](docs/REPRODUCIBILITY.md) · [Evidence inventory](docs/ARTIFACTS.md)
 
 Developed by **MD NAJMUL HOSSAIN** for the Elice AI Engineer (AX AI) assessment. This public repository contains the author's implementation and results. Issued assessment wording and candidate contact fields remain in the separate private submission worksheet. This is not an official Elice or Liquid AI product.
 
