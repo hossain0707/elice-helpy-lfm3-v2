@@ -1,0 +1,15 @@
+{
+  "epoch": 2,
+  "checkpoint": "step_00001386_4615502a285d",
+  "validation_loss": 0.9196801539105108,
+  "retention_passed": false,
+  "useful_improvement": true,
+  "metrics_file": "models/checkpoints/full_20261207T064345098850Z/evaluation_epoch_2/reviewed_metrics.json",
+  "retention_rank": [
+    72,
+    62,
+    35,
+    -0.9196801539105108
+  ],
+  "helpy_format_count": 35
+}

@@ -1,0 +1,16 @@
+﻿__pycache__/
+*.py[cod]
+.venv*/
+.release-tools/
+.ipynb_checkpoints/
+.cache/
+models/
+data/raw/
+data/cache/
+reproduction/
+*.pt
+*.safetensors
+*.token
+.env
+.env.*
+!*.example

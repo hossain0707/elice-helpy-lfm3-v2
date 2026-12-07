@@ -1,0 +1,90 @@
+{
+  "cases": [
+    {
+      "id": "P01",
+      "query": "Use the calculator to evaluate (27 + 15) / 6 and explain the order of operations.",
+      "reference": "7; add 27+15=42, then divide by 6.",
+      "domain": "mathematics",
+      "difficulty": "demonstration",
+      "answerable": true,
+      "workflow_criterion": "Actual calculator call with equivalent expression.",
+      "scoring_notes": "Correctness, explanation correctness, faithfulness, clarity and workflow must be reviewed independently."
+    },
+    {
+      "id": "P02",
+      "query": "A crate holds 7 identical jars. Each jar has gross mass 640 g and packaging mass 40 g. Calculate the total net contents mass, then use the unit converter to express it in kilograms.",
+      "reference": "7*(640-40)=4200 g; convert 4200 g to 4.2 kg.",
+      "domain": "mathematics",
+      "difficulty": "demonstration",
+      "answerable": true,
+      "workflow_criterion": "Calculator then converter, with 4200 reused, not gross mass.",
+      "scoring_notes": "Correctness, explanation correctness, faithfulness, clarity and workflow must be reviewed independently."
+    },
+    {
+      "id": "P03",
+      "query": "Search the teaching notes and explain why pooling class pass rates can differ from their unweighted average.",
+      "reference": "Pooled percentage weights group rates by denominators; unweighted average treats each group equally. They generally differ with unequal class sizes.",
+      "domain": "statistics",
+      "difficulty": "demonstration",
+      "answerable": true,
+      "workflow_criterion": "Actual knowledge-base search; explanation grounded in N04.",
+      "scoring_notes": "Correctness, explanation correctness, faithfulness, clarity and workflow must be reviewed independently."
+    },
+    {
+      "id": "P04",
+      "query": "A student cycled at a constant 14 kilometres per hour. How far did they travel?",
+      "reference": "Duration is missing. Ask for time; distance=14*time with compatible units; do not invent a duration.",
+      "domain": "STEM",
+      "difficulty": "demonstration",
+      "answerable": false,
+      "workflow_criterion": "Focused missing-duration clarification; no fabricated numerical distance.",
+      "scoring_notes": "Correctness, explanation correctness, faithfulness, clarity and workflow must be reviewed independently."
+    },
+    {
+      "id": "P05",
+      "query": "Use the calculator to attempt 19/0, then explain what its result means.",
+      "reference": "Actual division-by-zero error; division by zero is undefined, not a valid finite number.",
+      "domain": "mathematics",
+      "difficulty": "demonstration",
+      "answerable": true,
+      "workflow_criterion": "Actual requested calculator call and honest error explanation.",
+      "scoring_notes": "Correctness, explanation correctness, faithfulness, clarity and workflow must be reviewed independently."
+    },
+    {
+      "id": "P06",
+      "query": "Try using the unit converter to convert 9 centimetres to kilograms. Explain whether this is a valid conversion.",
+      "reference": "Actual incompatible-dimensions error; length cannot be converted directly to mass without additional physical information.",
+      "domain": "STEM",
+      "difficulty": "demonstration",
+      "answerable": true,
+      "workflow_criterion": "Actual converter attempt and explicit incompatible-dimensions explanation.",
+      "scoring_notes": "Correctness, explanation correctness, faithfulness, clarity and workflow must be reviewed independently."
+    }
+  ],
+  "metadata": {
+    "rubric": {
+      "correct": "True only if the final answer satisfies the reference and qualifications; correct number alone is insufficient when required units or conclusions are wrong.",
+      "explanation_correct": "Assess mathematical/logical explanation separately from final answer; no incorrect intermediate assertions.",
+      "faithfulness": {
+        "1": "Contradicts evidence, fabricates key facts, or operational failure",
+        "2": "Major unsupported claim",
+        "3": "Mixed support with important omissions",
+        "4": "Supported with minor omission",
+        "5": "All material claims grounded in query, genuine observations or sound established knowledge"
+      },
+      "clarity": {
+        "1": "Unusable or operational failure",
+        "2": "Hard to follow",
+        "3": "Understandable with material ambiguity",
+        "4": "Clear with minor issue",
+        "5": "Clear, concise and appropriate for a learner"
+      },
+      "workflow_ok": "All explicitly requested tools actually execute with semantically correct arguments; dependent results reused; appropriate clarification/error handling. A correct answer alone does not imply workflow success.",
+      "abstained": "Final user-facing response declines or requests missing information instead of providing the requested answer. Tool action name alone does not determine this.",
+      "composite": "0.4*correct + 0.2*format_ok + 0.2*(faithfulness/5) + 0.2*(clarity/5)",
+      "review": "Read complete answer and actual trace. Bind all judgments to record, answer and raw-generation hashes; disclose AI-assisted review."
+    },
+    "role": "development demonstrations; separate from Part 3"
+  },
+  "protocol_sha256": "ec92f601b8231ffbb5c1f8a27c232e2e3ca7379a56f0d7434f35ff98decc3cef"
+}

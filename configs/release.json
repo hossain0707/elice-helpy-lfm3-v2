@@ -1,0 +1,11 @@
+{
+  "github_repo": "hossain0707/elice-helpy-lfm3-v2",
+  "hf_repo": "hossain0909/Elice-Helpy-LFM3-1.7B-LoRA-V2",
+  "hf_artifact_revision": "cc8eb5ec63a118e1f51b41dea9853430fcd5383d",
+  "hf_model_card_revision": "71c316dac62f3c058c311853d4cfb2958233dda9",
+  "base_model": "LiquidAI/LFM3-1.7B",
+  "base_revision": "f382538cba9c99c6706a608e91c567c7b530b751",
+  "selected_epoch": 2,
+  "selected_checkpoint_manifest_sha256": "9c8e70751e26cbc4b8b7aefed2f9879f035afce331ef9850a27c9b51c3799136",
+  "weights_sha256": "b4e50fbf236c366eeefa25fe40d055adf8fcb3b9257077fa281a792e1b09fdee"
+}

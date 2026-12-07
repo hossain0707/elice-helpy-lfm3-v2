@@ -1,0 +1,109 @@
+{
+  "part2": {
+    "semantic_review_complete": true,
+    "status": "finalized hash-bound semantic review",
+    "count": 6,
+    "operational_failures": 0,
+    "format_compliance": 1,
+    "mean_latency_s": 11.88782035066591,
+    "p95_latency_s": 16.71601210697554,
+    "model_calls": 19,
+    "max_model_calls": 4,
+    "accuracy_by_difficulty": {
+      "demonstration": 1
+    },
+    "mean_faithfulness": 4.833333333333333,
+    "mean_clarity": 4.833333333333333,
+    "accuracy": 1,
+    "mean_composite": 0.9866666666666667,
+    "composite_sample_std": 0.020655911179772824,
+    "latency_sample_std_s": 2.7071104994695316,
+    "explanation_accuracy": 1,
+    "false_abstention_rate": 0.0,
+    "notice": "AI-assisted reviews must be disclosed. Format is application serialization, not raw model compliance. Small authored suite is not representative population accuracy. P95 is nearest rank.",
+    "workflow_correct": 4
+  },
+  "part3": {
+    "semantic_review_complete": true,
+    "status": "finalized hash-bound semantic review",
+    "count": 15,
+    "operational_failures": 4,
+    "format_compliance": 1,
+    "mean_latency_s": 13.78416158190618,
+    "p95_latency_s": 30.908009814098477,
+    "model_calls": 46,
+    "max_model_calls": 6,
+    "accuracy_by_difficulty": {
+      "adversarial": 0.6,
+      "easy": 1,
+      "hard": 0.4
+    },
+    "mean_faithfulness": 3.6,
+    "mean_clarity": 3.6666666666666665,
+    "accuracy": 0.6666666666666666,
+    "mean_composite": 0.7573333333333334,
+    "composite_sample_std": 0.3337977716836234,
+    "latency_sample_std_s": 7.852757661900595,
+    "explanation_accuracy": 0.6666666666666666,
+    "false_abstention_rate": 0.0,
+    "notice": "AI-assisted reviews must be disclosed. Format is application serialization, not raw model compliance. Small authored suite is not representative population accuracy. P95 is nearest rank.",
+    "workflow_correct": 9
+  },
+  "part4_baseline": {
+    "semantic_review_complete": true,
+    "status": "finalized hash-bound semantic review",
+    "count": 3,
+    "operational_failures": 0,
+    "format_compliance": 1,
+    "mean_latency_s": 17.38463227567263,
+    "p95_latency_s": 21.06283405306749,
+    "model_calls": 10,
+    "max_model_calls": 4,
+    "accuracy_by_difficulty": {
+      "demonstration": 0.6666666666666666
+    },
+    "mean_faithfulness": 4,
+    "mean_clarity": 4.333333333333333,
+    "accuracy": 0.6666666666666666,
+    "mean_composite": 0.8,
+    "composite_sample_std": 0.31240998703626616,
+    "latency_sample_std_s": 3.5408300629667075,
+    "explanation_accuracy": 0.6666666666666666,
+    "false_abstention_rate": 0.0,
+    "notice": "AI-assisted reviews must be disclosed. Format is application serialization, not raw model compliance. Small authored suite is not representative population accuracy. P95 is nearest rank.",
+    "workflow_correct": 2
+  },
+  "part4": {
+    "semantic_review_complete": true,
+    "status": "finalized hash-bound semantic review",
+    "count": 3,
+    "operational_failures": 1,
+    "format_compliance": 1,
+    "mean_latency_s": 29.6581159796721,
+    "p95_latency_s": 36.13162369909696,
+    "model_calls": 13,
+    "max_model_calls": 5,
+    "accuracy_by_difficulty": {
+      "demonstration": 0.6666666666666666
+    },
+    "mean_faithfulness": 4,
+    "mean_clarity": 3.6666666666666665,
+    "accuracy": 0.6666666666666666,
+    "mean_composite": 0.7733333333333334,
+    "composite_sample_std": 0.35851545759330006,
+    "latency_sample_std_s": 5.748297729354364,
+    "explanation_accuracy": 0.6666666666666666,
+    "false_abstention_rate": 0.0,
+    "notice": "AI-assisted reviews must be disclosed. Format is application serialization, not raw model compliance. Small authored suite is not representative population accuracy. P95 is nearest rank.",
+    "workflow_correct": 2,
+    "successful_editor_executions": 2
+  },
+  "limitations": [
+    "AI-assisted semantic review, not independent human certification",
+    "Small authored/development samples; no population generalization guarantee",
+    "Application format includes error fallbacks and does not measure learned raw-format compliance",
+    "Four Part 3 generation failures retained; one editor failure retains a valid baseline",
+    "Original minimum-loss checkpoint selected; extra retention acceptance failed",
+    "LFM Open License is custom and assessment open-source eligibility is unresolved"
+  ]
+}

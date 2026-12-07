@@ -1,0 +1,14 @@
+﻿Helpy LFM3 V2
+Author: MD NAJMUL HOSSAIN
+
+Modified derivative: rank-4 q_proj/v_proj LoRA fine-tuning of LiquidAI/LFM3-1.7B,
+revision f382538cba9c99c6706a608e91c567c7b530b751, epoch 2 / update 1386.
+Original base weights are not redistributed. Native tokenizer/template files are
+unchanged and remain subject to the original LFM Open License v1.0.
+Published adapter_config.json changes only base path/revision metadata for
+portability. Packaging does not modify the immutable adapter tensors.
+
+The included LFM license and upstream attribution remain applicable. The custom
+model license is not represented as OSI-approved. Author-created application code
+is separately MIT licensed. Dataset attribution/caveats are in DATA_SOURCES.md.
+No endorsement by Elice or Liquid AI is implied.

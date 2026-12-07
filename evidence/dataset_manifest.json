@@ -1,0 +1,44 @@
+{
+  "seed": 42,
+  "max_length": 512,
+  "train": 11077,
+  "validation": 2770,
+  "retained": 13847,
+  "overlength_excluded": 8662,
+  "train_sha256": "03e6306db9cfd6d18cab6089b2f6131481743729bb63521ccdd0f577c02ccf48",
+  "validation_sha256": "99a13f63879ddee5cd45464856e160d710841f6235a36ea4e05e60a0dc9c4cb9",
+  "template_sha256": "f45005c50cd2a97329722bf3a2dee9f16c04cdf825a589b280fb7e99e6827818",
+  "model_revision": "f382538cba9c99c6706a608e91c567c7b530b751",
+  "tokenization_config": {
+    "enable_thinking": true,
+    "educational_thinking": "native_and_helpy",
+    "padding": "right",
+    "preserve_thinking": true
+  },
+  "tokenization_sha256": "1266c46ccf35ffa2e25f80527d36ddb98fd74ff031725e569138752426f922cf",
+  "tokenization_code_sha256": "dfafdb2d5761245d05ec907144cdb2d34498b06724595dfd3a74b673692f0295",
+  "response_only_replay_policy": "mask immediate native closing-think token; supervise supplied final response and EOS without inventing native thoughts",
+  "composed_sha256": "6b1923fd6d29f00dfa690ac77b5cb196a16b8a4bd23c76c238078c586904252e",
+  "quality_report_sha256": "533bedb7a90027d8dbbf05b989d135ee583d984db93a6d1bae37a91c0e02bbe0",
+  "training_by_category": {
+    "mathematics": 10107,
+    "science": 884,
+    "programming": 86
+  },
+  "training_by_kind": {
+    "adaptation": 10107,
+    "replay": 970
+  },
+  "evaluation_files": {
+    "data/test/development.jsonl": "19dde0cec1b12a4d877d8638c8662589da316b7c94f834bd14c6e762f3959ba1",
+    "data/test/heldout.jsonl": "7c55db8ce2fb2b9c975c5aa20e390c40b70a252d8f95246df8f574bfa79c4977"
+  },
+  "frozen": true,
+  "freeze_approval": {
+    "approved": true,
+    "reviewer": "OpenAI Codex; AI-assisted engineering review",
+    "manifest_sha256": "64884f9b03ce745e793742e73b705f8a11e028c5e3cb7ef10de6a99ac0580c03",
+    "review_report_sha256": "7056096f7b5c1be84066187767b204351e4ffeedb0789fc282a522e48fe8ec0b",
+    "count_deviation_justification": "11077 training records instead of aspirational 20000-30000: exclude confirmed poor-quality sources/strata and 8662 overlength targets intact rather than truncate mathematical explanations or inflate duplicates. Preserves >=1000 assessment minimum, seed42 and grouped 80/20 split. Measure capability retention before full training."
+  }
+}

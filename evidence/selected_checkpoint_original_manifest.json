@@ -1,0 +1,112 @@
+{
+  "identity": {
+    "configuration": "e23c754646d93bc6a0235a5398f2feda276eda51addd927faa4b56515325dfb9",
+    "dataset": "988b8274f42bdfa62a06a7c9eaecf3860bcc8ec9705ebfefa651fe28861b7bd6",
+    "base_revision": "f382538cba9c99c6706a608e91c567c7b530b751",
+    "tokenizer_template": "f45005c50cd2a97329722bf3a2dee9f16c04cdf825a589b280fb7e99e6827818",
+    "implementation": "d2abf418c911f309d7b8c59cd9389ff5817599afdb7a6573becdaab5ed56f830",
+    "mode": "full",
+    "actual_train_ids": "c359015f06e2f6c921a050ad5794661a2ba212cb016ec0946de2f7c8b7a6cfef"
+  },
+  "state": {
+    "global_step": 1386,
+    "epoch": 1,
+    "batch_position": 11077,
+    "sampler": {
+      "seed": 43,
+      "epoch": 1,
+      "order_sha256": "d9f8f1038579a697becb0842bd167e8eb117d0b80ce732c6ac68880bd9b154a7"
+    },
+    "phase": "epoch_review_pending",
+    "samples_processed": 22154,
+    "tokens_processed": 6707066,
+    "elapsed_s": 4850.200797615806,
+    "history": [
+      {
+        "epoch": 1,
+        "checkpoint": "step_00000693_c16b69958f01",
+        "validation_loss": 0.9987986381392865,
+        "retention_passed": null,
+        "useful_improvement": null,
+        "semantic_review_status": "deferred_by_owner",
+        "metrics_file": "models/checkpoints/full_20261207T064345098850Z/evaluation_epoch_1/deferred_review.json"
+      }
+    ],
+    "best_validation_loss": 0.9987986381392865,
+    "plateau_epochs": 0,
+    "eligible": false,
+    "peak_training_gpu_allocated_bytes": 4129221632,
+    "recent_losses": [
+      {
+        "loss": 0.9773803591728211
+      },
+      {
+        "loss": 1.133408110588789
+      },
+      {
+        "loss": 0.9528848938643932
+      },
+      {
+        "loss": 1.2315054461359978
+      },
+      {
+        "loss": 1.0892723388969898
+      },
+      {
+        "loss": 1.0083840750157833
+      },
+      {
+        "loss": 1.126110665500164
+      },
+      {
+        "loss": 1.2138090059161186
+      },
+      {
+        "loss": 1.1243081279098988
+      },
+      {
+        "loss": 1.0236053615808487
+      },
+      {
+        "loss": 1.1689126547425985
+      },
+      {
+        "loss": 1.751409513875842
+      },
+      {
+        "loss": 0.9797048028558493
+      },
+      {
+        "loss": 1.1523755677044392
+      },
+      {
+        "loss": 1.8013102672994137
+      },
+      {
+        "loss": 1.0520974788814783
+      },
+      {
+        "loss": 0.8796065840870142
+      },
+      {
+        "loss": 1.0907855909317732
+      },
+      {
+        "loss": 0.9670452810823917
+      },
+      {
+        "loss": 0.9138270197436213
+      }
+    ]
+  },
+  "files": {
+    "README.md": "728b06e7ea72d7cc3042b26237962edd82565a650ec3e9d9bdfacd037d712686",
+    "adapter_model.safetensors": "b4e50fbf236c366eeefa25fe40d055adf8fcb3b9257077fa281a792e1b09fdee",
+    "adapter_config.json": "9663c6531cacf6499eec9771470e9e3bf9d73954d7da8c816d9483f2ab16d44a",
+    "chat_template.jinja": "f45005c50cd2a97329722bf3a2dee9f16c04cdf825a589b280fb7e99e6827818",
+    "tokenizer_config.json": "c4c568af6fe07ad160383704e05fd5344a6cdf9eba5195969c92886b53886e89",
+    "tokenizer.json": "41927bd314d17d7d7fadb44e10cd0919f7b71528d7741596d8cbd15c6945ec44",
+    "recovery.pt": "4a8b9c656d7ce33602ed84fa3507def823dc43b0f8ab220d3e0af249c1b05a0f"
+  },
+  "trusted_state_notice": "recovery.pt is pickle-bearing; load only your own locally generated hash-verified checkpoint."
+}

@@ -1,0 +1,913 @@
+{
+  "status": "reviewed",
+  "epoch": 2,
+  "checkpoint": "step_00001386_4615502a285d",
+  "validation": {
+    "assistant_token_nll": 0.9196801539105108,
+    "perplexity": 2.5084879315561124,
+    "supervised_tokens": 530287,
+    "examples": 2770,
+    "elapsed_s": 92.41890848008916,
+    "checkpoint": "step_00001386_4615502a285d"
+  },
+  "gates": [
+    {
+      "condition": "native",
+      "passed": false,
+      "useful_improvement": true,
+      "critical_regressions": [],
+      "format_pass": true,
+      "operational_pass": true,
+      "baseline": {
+        "n": 40,
+        "correct": 34,
+        "explanation_correct": 30,
+        "instruction_following": 36,
+        "raw_format_ok": 0,
+        "faithfulness_mean": 4.575,
+        "clarity_mean": 4.35,
+        "rouge_l_mean": 0.16621677517700906,
+        "rouge_l_sample_sd": 0.22985739835718416,
+        "mean_latency_s": 13.005140944058075,
+        "p95_latency_s_nearest_rank": 26.583749538986012,
+        "mean_generated_tokens": 500.4,
+        "operational_failures": 0,
+        "generation_limit_hits": 6
+      },
+      "candidate": {
+        "n": 40,
+        "correct": 35,
+        "explanation_correct": 30,
+        "instruction_following": 36,
+        "raw_format_ok": 0,
+        "faithfulness_mean": 4.625,
+        "clarity_mean": 4.4,
+        "rouge_l_mean": 0.16622876174659446,
+        "rouge_l_sample_sd": 0.22842034249531515,
+        "mean_latency_s": 14.337056118901819,
+        "p95_latency_s_nearest_rank": 29.231449790066108,
+        "mean_generated_tokens": 502.65,
+        "operational_failures": 0,
+        "generation_limit_hits": 6
+      },
+      "comparisons": [
+        {
+          "category": "mathematics",
+          "metric": "correct",
+          "n": 8,
+          "baseline": 8,
+          "candidate": 8,
+          "gains": 0,
+          "regressions": 0,
+          "paired_difference": 0.0,
+          "paired_bootstrap_95_interval": [
+            0.0,
+            0.0
+          ],
+          "margin": 0.0,
+          "passed": true
+        },
+        {
+          "category": "mathematics",
+          "metric": "explanation_correct",
+          "n": 8,
+          "baseline": 8,
+          "candidate": 8,
+          "gains": 0,
+          "regressions": 0,
+          "paired_difference": 0.0,
+          "paired_bootstrap_95_interval": [
+            0.0,
+            0.0
+          ],
+          "margin": 0.0,
+          "passed": true
+        },
+        {
+          "category": "mathematics",
+          "metric": "instruction_following",
+          "n": 8,
+          "baseline": 8,
+          "candidate": 8,
+          "gains": 0,
+          "regressions": 0,
+          "paired_difference": 0.0,
+          "paired_bootstrap_95_interval": [
+            0.0,
+            0.0
+          ],
+          "margin": 0.0,
+          "passed": true
+        },
+        {
+          "category": "mathematics",
+          "metric": "faithfulness",
+          "n": 8,
+          "baseline": 40,
+          "candidate": 40,
+          "gains": 0,
+          "regressions": 0,
+          "paired_difference": 0.0,
+          "paired_bootstrap_95_interval": [
+            0.0,
+            0.0
+          ],
+          "margin": 0.0,
+          "passed": true
+        },
+        {
+          "category": "mathematics",
+          "metric": "clarity",
+          "n": 8,
+          "baseline": 40,
+          "candidate": 40,
+          "gains": 0,
+          "regressions": 0,
+          "paired_difference": 0.0,
+          "paired_bootstrap_95_interval": [
+            0.0,
+            0.0
+          ],
+          "margin": 0.0,
+          "passed": true
+        },
+        {
+          "category": "science",
+          "metric": "correct",
+          "n": 8,
+          "baseline": 6,
+          "candidate": 6,
+          "gains": 0,
+          "regressions": 0,
+          "paired_difference": 0.0,
+          "paired_bootstrap_95_interval": [
+            0.0,
+            0.0
+          ],
+          "margin": 0.03,
+          "passed": true
+        },
+        {
+          "category": "science",
+          "metric": "explanation_correct",
+          "n": 8,
+          "baseline": 5,
+          "candidate": 4,
+          "gains": 1,
+          "regressions": 2,
+          "paired_difference": -0.125,
+          "paired_bootstrap_95_interval": [
+            -0.5,
+            0.25
+          ],
+          "margin": 0.03,
+          "passed": false
+        },
+        {
+          "category": "science",
+          "metric": "instruction_following",
+          "n": 8,
+          "baseline": 6,
+          "candidate": 6,
+          "gains": 0,
+          "regressions": 0,
+          "paired_difference": 0.0,
+          "paired_bootstrap_95_interval": [
+            0.0,
+            0.0
+          ],
+          "margin": 0.03,
+          "passed": true
+        },
+        {
+          "category": "science",
+          "metric": "faithfulness",
+          "n": 8,
+          "baseline": 34,
+          "candidate": 32,
+          "gains": 1,
+          "regressions": 4,
+          "paired_difference": -0.05,
+          "paired_bootstrap_95_interval": [
+            -0.17500000000000002,
+            0.1
+          ],
+          "margin": 0.03,
+          "passed": false
+        },
+        {
+          "category": "science",
+          "metric": "clarity",
+          "n": 8,
+          "baseline": 29,
+          "candidate": 29,
+          "gains": 1,
+          "regressions": 1,
+          "paired_difference": 0.0,
+          "paired_bootstrap_95_interval": [
+            -0.07500000000000001,
+            0.07500000000000001
+          ],
+          "margin": 0.03,
+          "passed": false
+        },
+        {
+          "category": "programming",
+          "metric": "correct",
+          "n": 8,
+          "baseline": 8,
+          "candidate": 8,
+          "gains": 0,
+          "regressions": 0,
+          "paired_difference": 0.0,
+          "paired_bootstrap_95_interval": [
+            0.0,
+            0.0
+          ],
+          "margin": 0.03,
+          "passed": true
+        },
+        {
+          "category": "programming",
+          "metric": "explanation_correct",
+          "n": 8,
+          "baseline": 5,
+          "candidate": 5,
+          "gains": 1,
+          "regressions": 1,
+          "paired_difference": 0.0,
+          "paired_bootstrap_95_interval": [
+            -0.375,
+            0.375
+          ],
+          "margin": 0.03,
+          "passed": false
+        },
+        {
+          "category": "programming",
+          "metric": "instruction_following",
+          "n": 8,
+          "baseline": 8,
+          "candidate": 8,
+          "gains": 0,
+          "regressions": 0,
+          "paired_difference": 0.0,
+          "paired_bootstrap_95_interval": [
+            0.0,
+            0.0
+          ],
+          "margin": 0.03,
+          "passed": true
+        },
+        {
+          "category": "programming",
+          "metric": "faithfulness",
+          "n": 8,
+          "baseline": 36,
+          "candidate": 37,
+          "gains": 1,
+          "regressions": 1,
+          "paired_difference": 0.025,
+          "paired_bootstrap_95_interval": [
+            -0.07500000000000001,
+            0.15000000000000002
+          ],
+          "margin": 0.03,
+          "passed": false
+        },
+        {
+          "category": "programming",
+          "metric": "clarity",
+          "n": 8,
+          "baseline": 37,
+          "candidate": 37,
+          "gains": 1,
+          "regressions": 1,
+          "paired_difference": 0.0,
+          "paired_bootstrap_95_interval": [
+            -0.07500000000000001,
+            0.07500000000000001
+          ],
+          "margin": 0.03,
+          "passed": false
+        },
+        {
+          "category": "reasoning",
+          "metric": "correct",
+          "n": 8,
+          "baseline": 5,
+          "candidate": 5,
+          "gains": 0,
+          "regressions": 0,
+          "paired_difference": 0.0,
+          "paired_bootstrap_95_interval": [
+            0.0,
+            0.0
+          ],
+          "margin": 0.03,
+          "passed": true
+        },
+        {
+          "category": "reasoning",
+          "metric": "explanation_correct",
+          "n": 8,
+          "baseline": 6,
+          "candidate": 6,
+          "gains": 1,
+          "regressions": 1,
+          "paired_difference": 0.0,
+          "paired_bootstrap_95_interval": [
+            -0.375,
+            0.375
+          ],
+          "margin": 0.03,
+          "passed": false
+        },
+        {
+          "category": "reasoning",
+          "metric": "instruction_following",
+          "n": 8,
+          "baseline": 6,
+          "candidate": 6,
+          "gains": 0,
+          "regressions": 0,
+          "paired_difference": 0.0,
+          "paired_bootstrap_95_interval": [
+            0.0,
+            0.0
+          ],
+          "margin": 0.03,
+          "passed": true
+        },
+        {
+          "category": "reasoning",
+          "metric": "faithfulness",
+          "n": 8,
+          "baseline": 37,
+          "candidate": 37,
+          "gains": 1,
+          "regressions": 1,
+          "paired_difference": 0.0,
+          "paired_bootstrap_95_interval": [
+            -0.07500000000000001,
+            0.07500000000000001
+          ],
+          "margin": 0.03,
+          "passed": false
+        },
+        {
+          "category": "reasoning",
+          "metric": "clarity",
+          "n": 8,
+          "baseline": 31,
+          "candidate": 31,
+          "gains": 1,
+          "regressions": 1,
+          "paired_difference": 0.0,
+          "paired_bootstrap_95_interval": [
+            -0.07500000000000001,
+            0.07500000000000001
+          ],
+          "margin": 0.03,
+          "passed": false
+        },
+        {
+          "category": "instruction",
+          "metric": "correct",
+          "n": 8,
+          "baseline": 7,
+          "candidate": 8,
+          "gains": 1,
+          "regressions": 0,
+          "paired_difference": 0.125,
+          "paired_bootstrap_95_interval": [
+            0.0,
+            0.375
+          ],
+          "margin": 0.03,
+          "passed": true
+        },
+        {
+          "category": "instruction",
+          "metric": "explanation_correct",
+          "n": 8,
+          "baseline": 6,
+          "candidate": 7,
+          "gains": 1,
+          "regressions": 0,
+          "paired_difference": 0.125,
+          "paired_bootstrap_95_interval": [
+            0.0,
+            0.375
+          ],
+          "margin": 0.03,
+          "passed": true
+        },
+        {
+          "category": "instruction",
+          "metric": "instruction_following",
+          "n": 8,
+          "baseline": 8,
+          "candidate": 8,
+          "gains": 0,
+          "regressions": 0,
+          "paired_difference": 0.0,
+          "paired_bootstrap_95_interval": [
+            0.0,
+            0.0
+          ],
+          "margin": 0.03,
+          "passed": true
+        },
+        {
+          "category": "instruction",
+          "metric": "faithfulness",
+          "n": 8,
+          "baseline": 36,
+          "candidate": 39,
+          "gains": 1,
+          "regressions": 0,
+          "paired_difference": 0.075,
+          "paired_bootstrap_95_interval": [
+            0.0,
+            0.22499999999999998
+          ],
+          "margin": 0.03,
+          "passed": true
+        },
+        {
+          "category": "instruction",
+          "metric": "clarity",
+          "n": 8,
+          "baseline": 37,
+          "candidate": 39,
+          "gains": 1,
+          "regressions": 0,
+          "paired_difference": 0.05,
+          "paired_bootstrap_95_interval": [
+            0.0,
+            0.15000000000000002
+          ],
+          "margin": 0.03,
+          "passed": true
+        }
+      ],
+      "uncertainty_limitations": "Paired percentile bootstrap is descriptive; small development suites and multiple domain gates do not certify preservation of all capabilities or independent generalization."
+    },
+    {
+      "condition": "helpy",
+      "passed": false,
+      "useful_improvement": false,
+      "critical_regressions": [],
+      "format_pass": false,
+      "operational_pass": true,
+      "baseline": {
+        "n": 40,
+        "correct": 37,
+        "explanation_correct": 35,
+        "instruction_following": 37,
+        "raw_format_ok": 38,
+        "faithfulness_mean": 4.8,
+        "clarity_mean": 4.65,
+        "rouge_l_mean": 0.07847138339084665,
+        "rouge_l_sample_sd": 0.030149105363443385,
+        "mean_latency_s": 14.18009737895336,
+        "p95_latency_s_nearest_rank": 25.896581662120298,
+        "mean_generated_tokens": 547.125,
+        "operational_failures": 0,
+        "generation_limit_hits": 2
+      },
+      "candidate": {
+        "n": 40,
+        "correct": 37,
+        "explanation_correct": 32,
+        "instruction_following": 38,
+        "raw_format_ok": 35,
+        "faithfulness_mean": 4.725,
+        "clarity_mean": 4.625,
+        "rouge_l_mean": 0.10894207748278942,
+        "rouge_l_sample_sd": 0.14825936313897828,
+        "mean_latency_s": 16.042419293138664,
+        "p95_latency_s_nearest_rank": 29.430067002074793,
+        "mean_generated_tokens": 556.575,
+        "operational_failures": 0,
+        "generation_limit_hits": 3
+      },
+      "comparisons": [
+        {
+          "category": "mathematics",
+          "metric": "correct",
+          "n": 8,
+          "baseline": 8,
+          "candidate": 8,
+          "gains": 0,
+          "regressions": 0,
+          "paired_difference": 0.0,
+          "paired_bootstrap_95_interval": [
+            0.0,
+            0.0
+          ],
+          "margin": 0.0,
+          "passed": true
+        },
+        {
+          "category": "mathematics",
+          "metric": "explanation_correct",
+          "n": 8,
+          "baseline": 8,
+          "candidate": 8,
+          "gains": 0,
+          "regressions": 0,
+          "paired_difference": 0.0,
+          "paired_bootstrap_95_interval": [
+            0.0,
+            0.0
+          ],
+          "margin": 0.0,
+          "passed": true
+        },
+        {
+          "category": "mathematics",
+          "metric": "instruction_following",
+          "n": 8,
+          "baseline": 8,
+          "candidate": 8,
+          "gains": 0,
+          "regressions": 0,
+          "paired_difference": 0.0,
+          "paired_bootstrap_95_interval": [
+            0.0,
+            0.0
+          ],
+          "margin": 0.0,
+          "passed": true
+        },
+        {
+          "category": "mathematics",
+          "metric": "faithfulness",
+          "n": 8,
+          "baseline": 40,
+          "candidate": 40,
+          "gains": 0,
+          "regressions": 0,
+          "paired_difference": 0.0,
+          "paired_bootstrap_95_interval": [
+            0.0,
+            0.0
+          ],
+          "margin": 0.0,
+          "passed": true
+        },
+        {
+          "category": "mathematics",
+          "metric": "clarity",
+          "n": 8,
+          "baseline": 40,
+          "candidate": 40,
+          "gains": 0,
+          "regressions": 0,
+          "paired_difference": 0.0,
+          "paired_bootstrap_95_interval": [
+            0.0,
+            0.0
+          ],
+          "margin": 0.0,
+          "passed": true
+        },
+        {
+          "category": "science",
+          "metric": "correct",
+          "n": 8,
+          "baseline": 8,
+          "candidate": 7,
+          "gains": 0,
+          "regressions": 1,
+          "paired_difference": -0.125,
+          "paired_bootstrap_95_interval": [
+            -0.375,
+            0.0
+          ],
+          "margin": 0.03,
+          "passed": false
+        },
+        {
+          "category": "science",
+          "metric": "explanation_correct",
+          "n": 8,
+          "baseline": 5,
+          "candidate": 5,
+          "gains": 1,
+          "regressions": 1,
+          "paired_difference": 0.0,
+          "paired_bootstrap_95_interval": [
+            -0.375,
+            0.375
+          ],
+          "margin": 0.03,
+          "passed": false
+        },
+        {
+          "category": "science",
+          "metric": "instruction_following",
+          "n": 8,
+          "baseline": 8,
+          "candidate": 7,
+          "gains": 0,
+          "regressions": 1,
+          "paired_difference": -0.125,
+          "paired_bootstrap_95_interval": [
+            -0.375,
+            0.0
+          ],
+          "margin": 0.03,
+          "passed": false
+        },
+        {
+          "category": "science",
+          "metric": "faithfulness",
+          "n": 8,
+          "baseline": 36,
+          "candidate": 35,
+          "gains": 1,
+          "regressions": 1,
+          "paired_difference": -0.025,
+          "paired_bootstrap_95_interval": [
+            -0.15000000000000002,
+            0.07500000000000001
+          ],
+          "margin": 0.03,
+          "passed": false
+        },
+        {
+          "category": "science",
+          "metric": "clarity",
+          "n": 8,
+          "baseline": 37,
+          "candidate": 34,
+          "gains": 1,
+          "regressions": 1,
+          "paired_difference": -0.07500000000000001,
+          "paired_bootstrap_95_interval": [
+            -0.30000000000000004,
+            0.07500000000000001
+          ],
+          "margin": 0.03,
+          "passed": false
+        },
+        {
+          "category": "programming",
+          "metric": "correct",
+          "n": 8,
+          "baseline": 8,
+          "candidate": 8,
+          "gains": 0,
+          "regressions": 0,
+          "paired_difference": 0.0,
+          "paired_bootstrap_95_interval": [
+            0.0,
+            0.0
+          ],
+          "margin": 0.03,
+          "passed": true
+        },
+        {
+          "category": "programming",
+          "metric": "explanation_correct",
+          "n": 8,
+          "baseline": 7,
+          "candidate": 6,
+          "gains": 1,
+          "regressions": 2,
+          "paired_difference": -0.125,
+          "paired_bootstrap_95_interval": [
+            -0.5,
+            0.25
+          ],
+          "margin": 0.03,
+          "passed": false
+        },
+        {
+          "category": "programming",
+          "metric": "instruction_following",
+          "n": 8,
+          "baseline": 8,
+          "candidate": 8,
+          "gains": 0,
+          "regressions": 0,
+          "paired_difference": 0.0,
+          "paired_bootstrap_95_interval": [
+            0.0,
+            0.0
+          ],
+          "margin": 0.03,
+          "passed": true
+        },
+        {
+          "category": "programming",
+          "metric": "faithfulness",
+          "n": 8,
+          "baseline": 38,
+          "candidate": 38,
+          "gains": 1,
+          "regressions": 2,
+          "paired_difference": 0.0,
+          "paired_bootstrap_95_interval": [
+            -0.1,
+            0.125
+          ],
+          "margin": 0.03,
+          "passed": false
+        },
+        {
+          "category": "programming",
+          "metric": "clarity",
+          "n": 8,
+          "baseline": 39,
+          "candidate": 38,
+          "gains": 1,
+          "regressions": 2,
+          "paired_difference": -0.025,
+          "paired_bootstrap_95_interval": [
+            -0.1,
+            0.05
+          ],
+          "margin": 0.03,
+          "passed": false
+        },
+        {
+          "category": "reasoning",
+          "metric": "correct",
+          "n": 8,
+          "baseline": 6,
+          "candidate": 6,
+          "gains": 1,
+          "regressions": 1,
+          "paired_difference": 0.0,
+          "paired_bootstrap_95_interval": [
+            -0.375,
+            0.375
+          ],
+          "margin": 0.03,
+          "passed": false
+        },
+        {
+          "category": "reasoning",
+          "metric": "explanation_correct",
+          "n": 8,
+          "baseline": 7,
+          "candidate": 7,
+          "gains": 0,
+          "regressions": 0,
+          "paired_difference": 0.0,
+          "paired_bootstrap_95_interval": [
+            0.0,
+            0.0
+          ],
+          "margin": 0.03,
+          "passed": true
+        },
+        {
+          "category": "reasoning",
+          "metric": "instruction_following",
+          "n": 8,
+          "baseline": 7,
+          "candidate": 7,
+          "gains": 1,
+          "regressions": 1,
+          "paired_difference": 0.0,
+          "paired_bootstrap_95_interval": [
+            -0.375,
+            0.375
+          ],
+          "margin": 0.03,
+          "passed": false
+        },
+        {
+          "category": "reasoning",
+          "metric": "faithfulness",
+          "n": 8,
+          "baseline": 38,
+          "candidate": 38,
+          "gains": 0,
+          "regressions": 0,
+          "paired_difference": 0.0,
+          "paired_bootstrap_95_interval": [
+            0.0,
+            0.0
+          ],
+          "margin": 0.03,
+          "passed": true
+        },
+        {
+          "category": "reasoning",
+          "metric": "clarity",
+          "n": 8,
+          "baseline": 35,
+          "candidate": 34,
+          "gains": 1,
+          "regressions": 2,
+          "paired_difference": -0.024999999999999994,
+          "paired_bootstrap_95_interval": [
+            -0.325,
+            0.2506249999999966
+          ],
+          "margin": 0.03,
+          "passed": false
+        },
+        {
+          "category": "instruction",
+          "metric": "correct",
+          "n": 8,
+          "baseline": 7,
+          "candidate": 8,
+          "gains": 1,
+          "regressions": 0,
+          "paired_difference": 0.125,
+          "paired_bootstrap_95_interval": [
+            0.0,
+            0.375
+          ],
+          "margin": 0.03,
+          "passed": true
+        },
+        {
+          "category": "instruction",
+          "metric": "explanation_correct",
+          "n": 8,
+          "baseline": 8,
+          "candidate": 6,
+          "gains": 0,
+          "regressions": 2,
+          "paired_difference": -0.25,
+          "paired_bootstrap_95_interval": [
+            -0.625,
+            0.0
+          ],
+          "margin": 0.03,
+          "passed": false
+        },
+        {
+          "category": "instruction",
+          "metric": "instruction_following",
+          "n": 8,
+          "baseline": 6,
+          "candidate": 8,
+          "gains": 2,
+          "regressions": 0,
+          "paired_difference": 0.25,
+          "paired_bootstrap_95_interval": [
+            0.0,
+            0.625
+          ],
+          "margin": 0.03,
+          "passed": true
+        },
+        {
+          "category": "instruction",
+          "metric": "faithfulness",
+          "n": 8,
+          "baseline": 40,
+          "candidate": 38,
+          "gains": 0,
+          "regressions": 2,
+          "paired_difference": -0.05,
+          "paired_bootstrap_95_interval": [
+            -0.1,
+            0.0
+          ],
+          "margin": 0.03,
+          "passed": false
+        },
+        {
+          "category": "instruction",
+          "metric": "clarity",
+          "n": 8,
+          "baseline": 35,
+          "candidate": 39,
+          "gains": 2,
+          "regressions": 0,
+          "paired_difference": 0.1,
+          "paired_bootstrap_95_interval": [
+            0.0,
+            0.25
+          ],
+          "margin": 0.03,
+          "passed": true
+        }
+      ],
+      "uncertainty_limitations": "Paired percentile bootstrap is descriptive; small development suites and multiple domain gates do not certify preservation of all capabilities or independent generalization."
+    }
+  ],
+  "retention_passed": false,
+  "useful_improvement": true,
+  "identity": {
+    "configuration": "e23c754646d93bc6a0235a5398f2feda276eda51addd927faa4b56515325dfb9",
+    "dataset": "988b8274f42bdfa62a06a7c9eaecf3860bcc8ec9705ebfefa651fe28861b7bd6",
+    "base_revision": "f382538cba9c99c6706a608e91c567c7b530b751",
+    "tokenizer_template": "f45005c50cd2a97329722bf3a2dee9f16c04cdf825a589b280fb7e99e6827818",
+    "implementation": "d2abf418c911f309d7b8c59cd9389ff5817599afdb7a6573becdaab5ed56f830",
+    "mode": "full",
+    "actual_train_ids": "c359015f06e2f6c921a050ad5794661a2ba212cb016ec0946de2f7c8b7a6cfef"
+  },
+  "review_disclosure": "AI-assisted reviews, reused development questions; no independent human certification. Scoring is separate from optimizer completion."
+}

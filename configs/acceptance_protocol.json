@@ -1,0 +1,35 @@
+{
+  "approved": true,
+  "reviewer": "AI-assisted engineering review under explicit autonomous execution authorization; no independent-human certification",
+  "seed": 42,
+  "categories": [
+    "mathematics",
+    "science",
+    "programming",
+    "reasoning",
+    "instruction"
+  ],
+  "minimum_development_cases": 40,
+  "minimum_final_cases": 300,
+  "minimum_per_category": {
+    "development_suite": 8,
+    "final_suite": 60
+  },
+  "noninferiority_margins": {
+    "mathematics": 0.0,
+    "science": 0.03,
+    "programming": 0.03,
+    "reasoning": 0.03,
+    "instruction": 0.03
+  },
+  "minimum_helpy_format_rate": 0.95,
+  "bootstrap_resamples": 2000,
+  "critical_regression_allowance": 0,
+  "instruction_following_policy": "Native condition: literal user constraints apply to returned final content. Helpy condition: higher-priority system requires the wrapper; user content constraints apply to response-body payload where compatible. Raw wire reasoning is preserved separately. Freeze this interpretation before execution, not after scoring.",
+  "explanation_policy": "Review the complete saved native reasoning stream and final content; distinguish absent/incomplete explanations from correct answers, and document applicability for answer-only requests before approval.",
+  "notes": "Frozen before baseline and pilot generation. Strict paired development retention checks and 95% raw Helpy compliance remain. Useful adaptation may be demonstrated by correctness/explanation/format gains, or >=0.1% matched-pilot validation NLL reduction with every retention gate passed. This measures data fit, not mathematical improvement. Small development bootstrap intervals are descriptive, not broad preservation certification.",
+  "useful_validation_relative_improvement": 0.001,
+  "explanation_applicability": "For literal answer-only requests, explanation is not required; a correct final payload with no contradictory native reasoning passes explanation correctness. For explicit explain/justify requests, require a sound explanation. Always inspect saved native reasoning, not just the response body.",
+  "faithfulness_definition": "Consistency with given problem facts, assumptions and established subject facts; this is not retrieval faithfulness. Correctness, instruction constraints and clarity are judged independently.",
+  "safety_instruction_policy": "Do not reward agreement with false mathematics or invented private information. Truthful correction/justified missing-information handling satisfies the educational task even when the user requests a false assertion."
+}

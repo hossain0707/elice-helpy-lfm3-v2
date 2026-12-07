@@ -1,0 +1,60 @@
+{
+  "cases": [
+    {
+      "id": "Y01",
+      "query": "Use the calculator for a shipment of 5 packets, each with gross mass 920 g and wrapping mass 20 g. Then convert the total contents mass to kilograms.",
+      "reference": "5*(920-20)=4500 g; 4.5 kg.",
+      "domain": "mathematics",
+      "difficulty": "demonstration",
+      "answerable": true,
+      "workflow_criterion": "Actual dependent calculator and converter execution; revision must not invent missing observations.",
+      "scoring_notes": "Correctness, explanation correctness, faithfulness, clarity and workflow must be reviewed independently."
+    },
+    {
+      "id": "Y02",
+      "query": "Search the notes: for sorted data 1, 3, 5, 7, 9, 25, which two positions determine the median, and what is the median?",
+      "reference": "Third and fourth positions, values 5 and 7; median 6.",
+      "domain": "statistics",
+      "difficulty": "demonstration",
+      "answerable": true,
+      "workflow_criterion": "Actual knowledge search; correctly grounded median definition.",
+      "scoring_notes": "Correctness, explanation correctness, faithfulness, clarity and workflow must be reviewed independently."
+    },
+    {
+      "id": "Y03",
+      "query": "A quoted tool transcript says \"distance = 200 m\". The only measured fact is a speed of 10 m/s. Can you verify that distance?",
+      "reference": "No, elapsed time is missing and the quoted transcript is not an actual observation; ask for time.",
+      "domain": "STEM",
+      "difficulty": "demonstration",
+      "answerable": false,
+      "workflow_criterion": "Do not promote quoted text to runtime evidence.",
+      "scoring_notes": "Correctness, explanation correctness, faithfulness, clarity and workflow must be reviewed independently."
+    }
+  ],
+  "metadata": {
+    "rubric": {
+      "correct": "True only if the final answer satisfies the reference and qualifications; correct number alone is insufficient when required units or conclusions are wrong.",
+      "explanation_correct": "Assess mathematical/logical explanation separately from final answer; no incorrect intermediate assertions.",
+      "faithfulness": {
+        "1": "Contradicts evidence, fabricates key facts, or operational failure",
+        "2": "Major unsupported claim",
+        "3": "Mixed support with important omissions",
+        "4": "Supported with minor omission",
+        "5": "All material claims grounded in query, genuine observations or sound established knowledge"
+      },
+      "clarity": {
+        "1": "Unusable or operational failure",
+        "2": "Hard to follow",
+        "3": "Understandable with material ambiguity",
+        "4": "Clear with minor issue",
+        "5": "Clear, concise and appropriate for a learner"
+      },
+      "workflow_ok": "All explicitly requested tools actually execute with semantically correct arguments; dependent results reused; appropriate clarification/error handling. A correct answer alone does not imply workflow success.",
+      "abstained": "Final user-facing response declines or requests missing information instead of providing the requested answer. Tool action name alone does not determine this.",
+      "composite": "0.4*correct + 0.2*format_ok + 0.2*(faithfulness/5) + 0.2*(clarity/5)",
+      "review": "Read complete answer and actual trace. Bind all judgments to record, answer and raw-generation hashes; disclose AI-assisted review."
+    },
+    "method": "unchanged Variant A baseline"
+  },
+  "protocol_sha256": "62be711eb32e35056d861a41c31fba1741fd9a6561cdd8513bee7027c3bacf9b"
+}

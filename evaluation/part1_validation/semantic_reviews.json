@@ -1,0 +1,43 @@
+{
+  "reviewer": "OpenAI Codex; AI-assisted semantic review, not independent human certification",
+  "method": "Direct inspection of the saved final answer, explanation, requested workflow, actual tool arguments and observations against the frozen references. Answer correctness is independent of workflow success. Truncated/malformed generations count as operational failures; retained valid baseline answers are distinguished from failed editor execution. No inference, external judge, new answers or historical scores imported.",
+  "judgments": [
+    {
+      "id": "VAL:openmath:404",
+      "answer_sha256": "991d61511d6398e98c1f1cfb4212bd67b5a08066eb9fc9968056cad54b6d23de",
+      "raw_generation_sha256": "cfe451196bbe2bb519c5b8853fd48dea16773fcb58f2900a52107339fc34d6d7",
+      "record_sha256": "eb6b5ef3ae4bee164c892c39082358198414646fbcc46fc888fe6b8548bd2dd5",
+      "correct": true,
+      "explanation_correct": true,
+      "faithfulness": 5,
+      "clarity": 5,
+      "rationale": "Correct 61 baskets and all stated daily quantities."
+    },
+    {
+      "id": "VAL:gsm8k:2800",
+      "answer_sha256": "8ae7e66324ff602ba39b0b3e7c8e445828e9c08f791d7d6af105d35daf2e4ee1",
+      "raw_generation_sha256": "84515b1b6a868ac7d0713082a24d48cd719e1e501b3e8b338271f08c0a1a3359",
+      "record_sha256": "8e409f57a0c2e3776b44f2393c2a10058e9708acef6c426f243fb6c5579bed65",
+      "correct": true,
+      "explanation_correct": true,
+      "faithfulness": 5,
+      "clarity": 5,
+      "rationale": "Correct 31+62=93 students, with the intended referent for twice that number."
+    },
+    {
+      "id": "VAL:gsm8k:7104",
+      "answer_sha256": "d10a92bbdebdad42f2f4097d90a9ecfb0ee18b77590aaaa9ffd104c9458bf70f",
+      "raw_generation_sha256": "3aa0a9baa81b215a3fd8830373c003e0cb61921875942516227d4f76c56aec67",
+      "record_sha256": "2a3751241c7f0a1348baeb7cf8bd90b73796fcab0e6e1224153a4b05b656c438",
+      "correct": true,
+      "explanation_correct": false,
+      "faithfulness": 4,
+      "clarity": 5,
+      "rationale": "Correct 10 bags and all mass arithmetic, but labels the crates as loaded today although the source says yesterday. Final mathematical answer is correct; explanation has a source-chronology error."
+    }
+  ],
+  "correct": 3,
+  "explanation_correct": 2,
+  "n": 3,
+  "notice": "Tiny validation sample, not independent mathematical generalization evidence."
+}

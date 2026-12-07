@@ -1,0 +1,7 @@
+{
+  "approved": true,
+  "reviewer": "OpenAI Codex; AI-assisted engineering review",
+  "manifest_sha256": "64884f9b03ce745e793742e73b705f8a11e028c5e3cb7ef10de6a99ac0580c03",
+  "review_report_sha256": "7056096f7b5c1be84066187767b204351e4ffeedb0789fc282a522e48fe8ec0b",
+  "count_deviation_justification": "11077 training records instead of aspirational 20000-30000: exclude confirmed poor-quality sources/strata and 8662 overlength targets intact rather than truncate mathematical explanations or inflate duplicates. Preserves >=1000 assessment minimum, seed42 and grouped 80/20 split. Measure capability retention before full training."
+}

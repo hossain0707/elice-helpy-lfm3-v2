@@ -1,0 +1,16 @@
+{
+  "validation": {
+    "assistant_token_nll": 0.9196801539105108,
+    "perplexity": 2.5084879315561124,
+    "supervised_tokens": 530287,
+    "examples": 2770,
+    "elapsed_s": 92.41890848008916,
+    "checkpoint": "step_00001386_4615502a285d"
+  },
+  "rougeL_mean": 0.4741495950869751,
+  "rougeL_sample_std": 0.1535811127859189,
+  "n": 3,
+  "raw_format_count": 3,
+  "operational_failures": 0,
+  "notice": "ROUGE-L compares complete Helpy reference targets and new raw model content on three validation cases. This small mandatory sample and validation perplexity do not establish mathematical accuracy."
+}

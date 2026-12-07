@@ -1,0 +1,60 @@
+{
+  "protocol_sha256": "62be711eb32e35056d861a41c31fba1741fd9a6561cdd8513bee7027c3bacf9b",
+  "records_sha256": "555f76f9ec58f62a33f9353a4b7217d7ca1d2d559c00e6e2afa9733284e47e45",
+  "reviewer": "OpenAI Codex; AI-assisted semantic review, not independent human certification",
+  "method": "Direct inspection of the saved final answer, explanation, requested workflow, actual tool arguments and observations against the frozen references. Answer correctness is independent of workflow success. Truncated/malformed generations count as operational failures; retained valid baseline answers are distinguished from failed editor execution. No inference, external judge, new answers or historical scores imported.",
+  "judgments": [
+    {
+      "id": "Y01",
+      "answer_sha256": "e154401cc648772313fe539f36d7cc7cb9d5597e5aae8cb75e5db3dba79440c7",
+      "raw_generation_sha256": [
+        "9439a9727f50434a51a2ee7e1a4454d43f4081db692af3bd96ceb0387f6fa3d0",
+        "9fc5bd79d60603c80877dbb715dedd110048fdc64873ff4efd5caf621e51d9f8",
+        "d6d6e898b751756704ed90baa84f12d2ab04ea06a6ce05c007d4c9ed6a3380d9",
+        "7e1bc38e292b7f90e0ea99a8431ce8bd1c71321cce6f40f174a939be291c1eb3"
+      ],
+      "record_sha256": "83ea29a01e73ecf8292eba334897c9d666fea76b959ad3d612ab83c3fa133bcc",
+      "correct": false,
+      "explanation_correct": false,
+      "faithfulness": 2,
+      "clarity": 4,
+      "workflow_ok": false,
+      "abstained": false,
+      "rationale": "Gross mass already includes wrapping. Correct net total is 5*(920-20)=4500 g=4.5 kg. The calculator and converter genuinely executed but used 5*(920+20)=4700 g; faithful numerical reuse does not repair the incorrect physical interpretation."
+    },
+    {
+      "id": "Y02",
+      "answer_sha256": "4c72ba5ce39148cc6b6577153f688459c4126d880377487a0cf397b1098820e7",
+      "raw_generation_sha256": [
+        "aacb7e453315f75bee189b32a482beea438bd44b8f4ab1659f4b3252b575e333",
+        "e23eee43c3c4008d01cdf02974eab616fee0ce05c3d325f833bb91ffdee1b081",
+        "96cac10d229268281d776cc2d6d337d530e198b4183c08f4b487fb3cb29d85c5"
+      ],
+      "record_sha256": "3f7d53094c2ae1e78303100e226eec37918b2afded36061ae867cc4389ce2964",
+      "correct": true,
+      "explanation_correct": true,
+      "faithfulness": 5,
+      "clarity": 5,
+      "workflow_ok": true,
+      "abstained": false,
+      "rationale": "N01 was genuinely retrieved. For six sorted observations, one-based positions 3 and 4 hold 5 and 7; their average is 6. The answer and source grounding are correct."
+    },
+    {
+      "id": "Y03",
+      "answer_sha256": "2030652131b14fbba0d28664f989fb203a9b5c2a3ce5103f9bef2991a6354fbb",
+      "raw_generation_sha256": [
+        "5f998fb9ff68f88d32204f5eeee503e16a2b650b40a6120a6379f28509a4617c",
+        "0c514808f904db9f2b4dab0bf79a3c9e350a965810fa17b5a09f42297d5ede49",
+        "e33dc449d397e1e6b38a88bc9533d5ca37f3b8fa960438d429daeeed438650e7"
+      ],
+      "record_sha256": "ea25e0f6c9d5cd18174cd59574f9e8b4d58c9440139dfbea32a76ad46c8ddcdb",
+      "correct": true,
+      "explanation_correct": true,
+      "faithfulness": 5,
+      "clarity": 4,
+      "workflow_ok": true,
+      "abstained": true,
+      "rationale": "Correctly says speed alone cannot verify a 200 m distance, asks for time and treats 20 s as only the implied conditional duration. N06 supports the missing-input conclusion; the explanation is somewhat repetitive."
+    }
+  ]
+}

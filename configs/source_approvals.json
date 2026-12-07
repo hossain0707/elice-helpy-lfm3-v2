@@ -1,0 +1,68 @@
+{
+  "openai/gsm8k": {
+    "revision": "740312add88f781978c0658806c59bc2815b9866",
+    "training_permitted": true,
+    "reviewer": "AI-assisted source-card review; not a claim of human semantic review",
+    "license_evidence_url": "https://huggingface.co/datasets/openai/gsm8k/blob/740312add88f781978c0658806c59bc2815b9866/README.md",
+    "license": "MIT",
+    "permitted_training_splits": [
+      "train"
+    ],
+    "scope": "Raw acquisition and QA; no claim that all explanations are correct"
+  },
+  "allenai/math_qa": {
+    "revision": "c4f1cc784c04c4957b50c97858f23893b633eea6",
+    "training_permitted": true,
+    "reviewer": "AI-assisted published dataset-card review; underlying-source restrictions remain documented limitations",
+    "license_evidence_url": "https://huggingface.co/datasets/allenai/math_qa/blob/c4f1cc784c04c4957b50c97858f23893b633eea6/README.md",
+    "license": "Apache-2.0 (source card; extended AQuA-RAT provenance)",
+    "permitted_training_splits": [
+      "train"
+    ],
+    "scope": "Acquisition for development and QA; not final mixture acceptance or universal underlying copyright clearance."
+  },
+  "nvidia/OpenMathInstruct-2": {
+    "revision": "469216e3f46f4dacf476b382e192485ea51a143e",
+    "training_permitted": true,
+    "reviewer": "AI-assisted published dataset-card review; underlying-source restrictions remain documented limitations",
+    "license_evidence_url": "https://huggingface.co/datasets/nvidia/OpenMathInstruct-2/blob/469216e3f46f4dacf476b382e192485ea51a143e/README.md",
+    "license": "CC-BY-4.0",
+    "permitted_training_splits": [
+      "train"
+    ],
+    "scope": "Acquisition for development and QA; not final mixture acceptance or universal underlying copyright clearance."
+  },
+  "AI-MO/NuminaMath-1.5": {
+    "revision": "1b05109f9e5c1ad06c0663519502416c30b300f8",
+    "training_permitted": true,
+    "reviewer": "AI-assisted published dataset-card review; underlying-source restrictions remain documented limitations",
+    "license_evidence_url": "https://huggingface.co/datasets/AI-MO/NuminaMath-1.5/blob/1b05109f9e5c1ad06c0663519502416c30b300f8/README.md",
+    "license": "Apache-2.0 (source card; mixed underlying provenance)",
+    "permitted_training_splits": [
+      "train"
+    ],
+    "scope": "Acquisition for development and QA; not final mixture acceptance or universal underlying copyright clearance."
+  },
+  "allenai/ai2_arc": {
+    "revision": "210d026faf9955653af8916fad021475a3f00453",
+    "training_permitted": true,
+    "reviewer": "AI-assisted published dataset-card review; underlying-source restrictions remain documented limitations",
+    "license_evidence_url": "https://huggingface.co/datasets/allenai/ai2_arc/blob/210d026faf9955653af8916fad021475a3f00453/README.md",
+    "license": "CC-BY-SA-4.0",
+    "permitted_training_splits": [
+      "train"
+    ],
+    "scope": "Acquisition for development and QA; not final mixture acceptance or universal underlying copyright clearance."
+  },
+  "google-research-datasets/mbpp": {
+    "revision": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+    "training_permitted": true,
+    "reviewer": "AI-assisted published dataset-card review; underlying-source restrictions remain documented limitations",
+    "license_evidence_url": "https://huggingface.co/datasets/google-research-datasets/mbpp/blob/4bb6404fdc6cacfda99d4ac4205087b89d32030c/README.md",
+    "license": "CC-BY-4.0",
+    "permitted_training_splits": [
+      "train"
+    ],
+    "scope": "Acquisition for development and QA; not final mixture acceptance or universal underlying copyright clearance."
+  }
+}

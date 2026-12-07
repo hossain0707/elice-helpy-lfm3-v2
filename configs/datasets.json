@@ -1,0 +1,89 @@
+{
+  "sources": [
+    {
+      "id": "openai/gsm8k",
+      "key": "gsm8k",
+      "revision": "740312add88f781978c0658806c59bc2815b9866",
+      "enabled": true,
+      "configuration": "main",
+      "split": "train",
+      "category": "mathematics",
+      "kind": "adaptation",
+      "adapter": "gsm8k",
+      "selection": "stream_buffer_shuffle",
+      "max_raw_records": 15000,
+      "decision": "Accepted for raw acquisition from official MIT-licensed pinned main/train source; dataset QA and final mixture acceptance remain pending."
+    },
+    {
+      "id": "allenai/math_qa",
+      "key": "mathqa",
+      "revision": "c4f1cc784c04c4957b50c97858f23893b633eea6",
+      "enabled": true,
+      "configuration": null,
+      "split": "train",
+      "category": "reasoning",
+      "kind": "adaptation",
+      "adapter": "educational_qa",
+      "selection": "stream_buffer_shuffle",
+      "max_raw_records": 15000,
+      "decision": "Acquire bounded raw training candidate for inspection; inclusion in final mixture requires fresh QA, token lengths and provenance review."
+    },
+    {
+      "id": "nvidia/OpenMathInstruct-2",
+      "key": "openmath",
+      "revision": "469216e3f46f4dacf476b382e192485ea51a143e",
+      "enabled": true,
+      "configuration": null,
+      "split": "train",
+      "category": "mathematics",
+      "kind": "adaptation",
+      "adapter": "openmath",
+      "selection": "stream_buffer_shuffle",
+      "max_raw_records": 15000,
+      "decision": "Acquire bounded raw training candidate for inspection; inclusion in final mixture requires fresh QA, token lengths and provenance review."
+    },
+    {
+      "id": "AI-MO/NuminaMath-1.5",
+      "key": "numina",
+      "revision": "1b05109f9e5c1ad06c0663519502416c30b300f8",
+      "enabled": true,
+      "configuration": null,
+      "split": "train",
+      "category": "mathematics",
+      "kind": "adaptation",
+      "adapter": "numina",
+      "selection": "stream_buffer_shuffle",
+      "max_raw_records": 15000,
+      "decision": "Acquire bounded raw training candidate for inspection; inclusion in final mixture requires fresh QA, token lengths and provenance review."
+    },
+    {
+      "id": "allenai/ai2_arc",
+      "key": "arc",
+      "revision": "210d026faf9955653af8916fad021475a3f00453",
+      "enabled": true,
+      "configuration": "ARC-Challenge",
+      "split": "train",
+      "category": "science",
+      "kind": "replay",
+      "adapter": "arc_replay",
+      "selection": "stream_buffer_shuffle",
+      "max_raw_records": 15000,
+      "decision": "Acquire bounded raw training candidate for inspection; inclusion in final mixture requires fresh QA, token lengths and provenance review."
+    },
+    {
+      "id": "google-research-datasets/mbpp",
+      "key": "mbpp",
+      "revision": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+      "enabled": true,
+      "configuration": "sanitized",
+      "split": "train",
+      "category": "programming",
+      "kind": "replay",
+      "adapter": "mbpp_replay",
+      "selection": "stream_buffer_shuffle",
+      "max_raw_records": 15000,
+      "decision": "Acquire bounded raw training candidate for inspection; inclusion in final mixture requires fresh QA, token lengths and provenance review."
+    }
+  ],
+  "additional_sources": "Add reviewed native conversation/replay and instruction sources; do not label guessed teacher answers verified."
+}

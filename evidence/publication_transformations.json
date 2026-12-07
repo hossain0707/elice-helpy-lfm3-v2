@@ -1,0 +1,38 @@
+{
+  "transformations": [
+    {
+      "file": "evidence\\environment_manifest.json",
+      "original_sha256": "8baeae52a68e135f23c617900d511bd689c111a1d2e6e7b9ae00b7c336561c49",
+      "public_sha256": "9ad84f8bc30258aafe6c79d7233ce20c1d90fec519776d073650521b2d92deb1",
+      "changes": [
+        "absolute interpreter path",
+        "physical GPU UUID"
+      ]
+    },
+    {
+      "file": "evidence\\training_log.jsonl",
+      "original_sha256": "dffddbdafb479103ac09b02d80b6695cfc35c164f8cdbd84b2238a18943005ce",
+      "public_sha256": "32e8b94f934935ada155a7606b9b7dae43c426dcdb44b3a8c7db3e602bcd7ac5",
+      "changes": [
+        "physical GPU UUID only; all measured losses, steps, timing and memory values retained"
+      ]
+    },
+    {
+      "file": "evidence\\baseline\\native.jsonl",
+      "original_sha256": "5be2bfeb82198d947f4645bdcf16a0901df34004bc9012f9575864f4388c5e9b",
+      "public_sha256": "d10b68f6d7d3705c25a0437f371652214346015217922c9d1788ed30277f2e2a",
+      "changes": [
+        "complete 40-case development projection; validation sample omitted with explicit disclosure"
+      ]
+    },
+    {
+      "file": "evidence\\baseline\\helpy.jsonl",
+      "original_sha256": "75a6fdca69aec6dd1944cc5ca20f3d84cf9082b48d0eb287722c4248ef6ede10",
+      "public_sha256": "53a4c3537d4bc43cdd325326794ab83041173a10e81c29ddfc7899524adf7cdf",
+      "changes": [
+        "complete 40-case development projection; validation sample omitted with explicit disclosure"
+      ]
+    }
+  ],
+  "notice": "Original private records remain unchanged. Published projections/redacted metadata are not mislabeled byte-identical originals."
+}

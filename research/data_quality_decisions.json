@@ -1,0 +1,980 @@
+{
+  "gsm8k:5239": {
+    "record_hash": "91fc833cf61e39865322962a5c84cc4b25524e91875c5bc3cabb80297bb76a28",
+    "decision": "exclude",
+    "reviewer": "AI-assisted mathematical/semantic inspection of exact fresh V2 source records",
+    "evidence": "120 peanuts consumed over 120 minutes does not specify timing of first/last consumption. Including both endpoints produces 119 gaps; source assumes a one-minute schedule without stating endpoints. Exclude for unresolved temporal ambiguity."
+  },
+  "gsm8k:4169": {
+    "record_hash": "62331109868ea0f2d4569758c2c6cc8c1016351ffd99a17fb285fd8297b8f3d6",
+    "decision": "retain",
+    "reviewer": "AI-assisted mathematical/semantic inspection of exact fresh V2 source records",
+    "evidence": "180//3=60 verified with integer arithmetic; 2/5*(180+60)=96 independently verifies the total. Source works through proportionate picking by fruit type; that distribution is an illustrative additional assumption, not determined by the question. No claim of full independent semantic certification."
+  },
+  "gsm8k:1073": {
+    "record_hash": "793534dd5301974d93acb82b2547e4f668fc824c83bc0944923ff0e46ede43c4",
+    "decision": "exclude",
+    "reviewer": "AI-assisted mathematical/semantic inspection of exact fresh V2 source records",
+    "evidence": "Freshly inspected explanation swaps eastward/westward cohorts in two intermediate sentences. Final 2870 and annotation arithmetic are correct; exclude for explanation inconsistency, not numerical failure."
+  },
+  "gsm8k:394": {
+    "record_hash": "0b932f6192ad62c1345f320eb5aa5b8ec0b09d4f086c66d6545036aa619a0ba9",
+    "decision": "exclude",
+    "reviewer": "AI-assisted mathematical/semantic inspection of exact fresh V2 source records",
+    "evidence": "560//10=56 is arithmetically correct. However question says five crackers per night while explanation uses five two-cracker sandwiches (ten crackers). Literal interpretation gives 112 nights; exclude ambiguous units rather than silently rewriting."
+  },
+  "mathqa:8132": {
+    "record_hash": "23f85731c1741f31a3b57f7220ab7e6c6b62f54bd939f7ca62e08d3ff319aa74",
+    "decision": "exclude",
+    "reviewer": "AI-assisted mathematical/semantic inspection of exact fresh V2 source records",
+    "evidence": "Let total distance x: x/70+x/80=12 implies 15*x/560=12 and x=448 km, not source choice 560 km. The source itself states this equation but solves it incorrectly."
+  },
+  "mathqa:5244": {
+    "record_hash": "1d1937a317115ea34538900c5c4b23d73e66fa491b983bfa6f81ae0aefc4e67d",
+    "decision": "exclude",
+    "reviewer": "AI-assisted mathematical/semantic inspection of exact fresh V2 source records",
+    "evidence": "x=1.2*y and x+y=590 imply y=5900/22=268.181818..., not the asserted equality 5900/22=500/2=268; neither 500/2 nor exact y equals 268. Source intermediate arithmetic is inconsistent."
+  },
+  "mathqa:18741": {
+    "record_hash": "912b6b72aa7fed878bddda72ce08bf1288e25ea62b352dfc3ddf54a358046007",
+    "decision": "exclude",
+    "reviewer": "AI-assisted mathematical/semantic inspection of exact fresh V2 source records",
+    "evidence": "The stated fractions imply x=126 and ten percent is 12.6, a quantity. Chosen option 12.6% introduces percent units on an absolute quantity; source question and options disagree in units."
+  },
+  "gsm8k:2770": {
+    "record_hash": "1b6817e99a9d5d536a48cd11f8dc476f1053681321033bed6d10a939b1b433bf",
+    "decision": "exclude",
+    "reviewer": "AI-assisted fresh-record mathematical and dimensional review",
+    "evidence": "5*10+10*2+6*3+10*2=108. Its explanation ends 108 but final source delimiter says 106; final target is wrong."
+  },
+  "openmath:2743": {
+    "record_hash": "d21f923ed25958c51bfff80b2ef5cef3d61b08eb6746d0eb26271cb21e16c696",
+    "decision": "retain",
+    "reviewer": "AI-assisted fresh-record mathematical and dimensional review",
+    "evidence": "Independent arithmetic: 50+20+18+20=108; complete explanation and final target agree."
+  },
+  "openmath:7585": {
+    "record_hash": "a47b815aac03e6ac7d5382422dbc279bb7263e79eb1026e9ed5840ee3a5e38d3",
+    "decision": "retain",
+    "reviewer": "AI-assisted fresh-record mathematical and dimensional review",
+    "evidence": "Independent arithmetic: 50+20+18+20=108; duplicate will be deduplicated, not cross-split."
+  },
+  "gsm8k:4815": {
+    "record_hash": "b7003850e3193343bf2448bad0e01cf488769c770ccf9bb7392634ce19d260ee",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '132' and '\\\\$132' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:602": {
+    "record_hash": "ee47d148e8c2ec4d3d495ec8e89b2d5641aca0c3b6f4e8bba7fdbc385004d9fd",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '132' and '\\\\$132' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:7037": {
+    "record_hash": "380ad403e5798a3346da46bf3890c4bfcbc2391001b8b58687411cbf49295f3a",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '50' and '50\\\\%' are equal by exact Fraction arithmetic; second source adds explicit percentage notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:1047": {
+    "record_hash": "02fd7f00585f9dc70dbec09e9bb6c3949c1679186e536a40cab976a86146531f",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '50' and '50\\\\%' are equal by exact Fraction arithmetic; second source adds explicit percentage notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:229": {
+    "record_hash": "592bcc969cb7b8e47bb21ccf70d46dbddf8892b73426cd91b3a81df730e6e4ca",
+    "decision": "retain",
+    "reviewer": "AI-assisted fresh-record mathematical and dimensional review",
+    "evidence": "1000/25=40 sections; 40*(3/4)*(1/2)=15 sections =375 feet. Both sources express the same physical amount in different units; explanations explicitly identify those units."
+  },
+  "numina:1456": {
+    "record_hash": "5f65c6e431f4985ef9ba19e38baf618a78bf8325434c9310c61f4e60ef9aaa0b",
+    "decision": "retain",
+    "reviewer": "AI-assisted fresh-record mathematical and dimensional review",
+    "evidence": "375 feet equals 15 sections of 25 feet; both source explanations are dimensionally consistent. Retain as equivalent response representation, then exact-deduplicate."
+  },
+  "gsm8k:651": {
+    "record_hash": "4ac59dedeb50b16883dade261ecc9a1c174d39ad15f8a9d002197595b7476950",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '117' and '\\\\$117' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:1616": {
+    "record_hash": "a97ebfde181c926875932bfc8917c36062c1779305a88f36708ee035f009fe06",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '117' and '\\\\$117' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:1435": {
+    "record_hash": "02eadaca625bd9d12858d7c5147e8ca39c158ae2759845055a88553f88bb9043",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '3' and '\\\\$3.00' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:1639": {
+    "record_hash": "ed197b3966c8a0246881ed12388d13f6ef94bb329e5768b349634ec80c9fa0ee",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '3' and '\\\\$3.00' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:5246": {
+    "record_hash": "9a0b535926d0525f0bae21b658a89a482eee40980578fa628d19e7a617ab7fe3",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '171' and '\\\\$171' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:1967": {
+    "record_hash": "3a6d0595bf86c9981e3f34757cd6be568bba87d429c3d646751c09f4e0ff074e",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '171' and '\\\\$171' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:1858": {
+    "record_hash": "e9bf92292565d24646061b89ae25fe6ecd6d3220ff6819a559c47cdb352dc26b",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '200,000' and '\\\\$200,000' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:2066": {
+    "record_hash": "01be5358a2b89937facd39454ba6ac1d85ad1a3cc9b6b24099d28160ac6f47fc",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '200,000' and '\\\\$200,000' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:1439": {
+    "record_hash": "440e90f878a541f466ec2e557224dfdd121e4c2c102c4611edd9d186317e72c9",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '5' and '\\\\$5' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:2084": {
+    "record_hash": "36c19f9a5967891a58c0070405eb70341ed87498563d9fef534e1f088eaeed21",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '5' and '\\\\$5' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:3625": {
+    "record_hash": "e5f5e8d3f9ce01cbc9fff3884849453022a2211b8864c98af96dab3e7506566a",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '6' and '\\\\$6' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:2358": {
+    "record_hash": "6f54665086300a2583d1740638f474cc89315f322071d1ace9c7feee32f1e6b9",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '6' and '\\\\$6' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:5123": {
+    "record_hash": "2dfe01675e7ed0ad594af2aa3a4022bb74820a473c8727574a91cccf8bfed90e",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '24' and '\\\\$24' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:2626": {
+    "record_hash": "1264df073bbe2d3a00a03ad61343f8426b1971d0a6c40c4b941854d3f71996ac",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '24' and '\\\\$24' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:1725": {
+    "record_hash": "93ccc3b9dadde48702de76156a56f2617554bdaffc207fc499586884970d1b11",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '200' and '\\\\$200' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:2679": {
+    "record_hash": "15a56910299915f36f5605515b28575c5a6febc1654e63873e32d8642d42a2aa",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '200' and '\\\\$200' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:5465": {
+    "record_hash": "d818e595556bffbab2cd321056ee8d00f950100dd6b215239a7ee8827be8fd76",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '680' and '\\\\$680' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:2728": {
+    "record_hash": "d42d92453479da86d04929d02e481e8dcee708e92f7f62f174bafec578f03ad0",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '680' and '\\\\$680' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:1344": {
+    "record_hash": "d18057ea411fe3fc0ba0635c6618b2d84dbff32362c6afa8c125798124591d9e",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '20800' and '\\\\$20,800' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:2832": {
+    "record_hash": "06cd90a0b1a5da7f2300f6f811641d55801a0e8cec6e0b604b680f3f18cf28ec",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '20800' and '\\\\$20,800' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:2006": {
+    "record_hash": "c789d17519985f30dbf9343235e0894b2cfe731b7f720d0b01d8ac83b04debce",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '130' and '\\\\$130' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:2902": {
+    "record_hash": "0b60f115232cc04b2cf483b08106b2c24c7f0cd0383b9838f79267dbcb049cc2",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '130' and '\\\\$130' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:235": {
+    "record_hash": "93707b15dac24d7645c8ececb4e2dd6cbfefa9aa26212ad26ace4509640b0271",
+    "decision": "retain",
+    "reviewer": "AI-assisted fresh-record mathematical and dimensional review",
+    "evidence": "Collected 5*(1+2)=15; parents GIVE 2*15=30 additional trains; total45. Source reasoning distinguishes existing collection and additional gift."
+  },
+  "numina:2927": {
+    "record_hash": "97e1964563cd78373ad08bcbc0f3ff890b3384abc87d93844b8110b737659509",
+    "decision": "exclude",
+    "reviewer": "AI-assisted fresh-record mathematical and dimensional review",
+    "evidence": "Interprets parents giving twice the existing collection as merely doubling total holdings. Literal gift is additional30, so total45, not30."
+  },
+  "gsm8k:5464": {
+    "record_hash": "c1267e45b87b723cd98728edd49928a3b90844e1f31abcf62707f710e00bab2f",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '41' and '\\\\$41' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:3039": {
+    "record_hash": "5331845ca66a67d689ad34b62b316cc0d08233c05adcead6894755aa5f2e6fe0",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '41' and '\\\\$41' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:6829": {
+    "record_hash": "4eb44b28490107d62baf90905f7714ed8100800d2c51759fe1fa1956891577e3",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '17' and '\\\\$17' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:3170": {
+    "record_hash": "4df7c41586748c4f799da0c94fe9bd9daf688797ffad41190666828e87971848",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '17' and '\\\\$17' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:665": {
+    "record_hash": "73479ae17184735230c9d22dc887ba88450fe3220bcfdc883c7f5675cc8e9663",
+    "decision": "retain",
+    "reviewer": "AI-assisted fresh-record mathematical and dimensional review",
+    "evidence": "Each of two children takes three apples:50-2*3-2*10=24. Wording does not say three apples per teacher."
+  },
+  "numina:3389": {
+    "record_hash": "a6a8a551b0f27a38edaf2eea78e33c778a0116c10f56924d1019f68de38b103b",
+    "decision": "exclude",
+    "reviewer": "AI-assisted fresh-record mathematical and dimensional review",
+    "evidence": "Invents three apples PER teacher; question states three apples per child. Twelve apples given away is unsupported; literal reading leaves24."
+  },
+  "gsm8k:3111": {
+    "record_hash": "e81d354e0c621615cb29cfdc0de1d72e7951a88f22cc3d9923a662bd2f80964e",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '1200' and '\\\\$1200' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:3462": {
+    "record_hash": "f1c61f0a483314d2b45f3b239453f7462cf9fc61c8746f53d00072797eec8e4a",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '1200' and '\\\\$1200' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:4401": {
+    "record_hash": "cc13beefb47b1a6c2e2d2941122790bd328055c7d1b542583b7f0d4a9ea02298",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '65' and '\\\\$65' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:3475": {
+    "record_hash": "c7e7c1b58313dea09577888e0239ccf0ff65bfb2fe24b2ad7ded0d55e03cb84b",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '65' and '\\\\$65' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:5064": {
+    "record_hash": "d66817f90e25eb93742b26b726921a02597a5fca1b5c315309abb959472e55f3",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '2100' and '\\\\$2100' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:3806": {
+    "record_hash": "5dfec6a5e082ffa1bd810a6e706f30930da96c398f00e1d8af0aebfdcf9376fc",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '2100' and '\\\\$2100' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:5319": {
+    "record_hash": "3970840beae551dca6d96c76f70706ecaa4f57312f682f57bf19247319a8fc73",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '32' and '\\\\$32' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:4074": {
+    "record_hash": "fdb843fd268720903bfc72e62044599a8bf7687b23e2fd65f340b33dbc7d945f",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '32' and '\\\\$32' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:228": {
+    "record_hash": "549c2237e71f8661433c9cea91b033224621faf1e6ef044e1defade005187047",
+    "decision": "exclude",
+    "reviewer": "AI-assisted fresh-record mathematical and dimensional review",
+    "evidence": "Drivers=120, public transport=40; difference80. Source erroneously subtracts40 from80 non-drivers."
+  },
+  "numina:4593": {
+    "record_hash": "0dd8de74d796c0d9c0f29e1e5cd38b99cdf34774835463fbaecac42422dcb483",
+    "decision": "retain",
+    "reviewer": "AI-assisted fresh-record mathematical and dimensional review",
+    "evidence": "Drivers .6*200=120; public transport .5*80=40;120-40=80."
+  },
+  "gsm8k:1939": {
+    "record_hash": "6249e8aea52f4edabd6733cea964bd6b56d621e2b9f94e1884879596d7e1cabc",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '54' and '\\\\$54' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:4627": {
+    "record_hash": "50607b799a13f7f4ad5f910313d0c7b16b4d8c4847cc6161a493d40c86893cd2",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '54' and '\\\\$54' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:7400": {
+    "record_hash": "e28725da29c2e00a93b5e09d7581659c9f3d27e8133d6b4d6bf1e98914d52801",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '49' and '\\\\$49' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:5696": {
+    "record_hash": "3dbf96757df2fd479a4708e4e5847028fa32e69ea675e35758fd424de067803f",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '49' and '\\\\$49' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:4999": {
+    "record_hash": "c98e93ce850379240eba3c9fea1aef9c2c48f90361b1acf1daff4d6021a5a20d",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '5' and '\\\\$5' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:5758": {
+    "record_hash": "584511a7e690c1f4e3b1af199c4cd52596b796b6d65048902014375eed818846",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '5' and '\\\\$5' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:3874": {
+    "record_hash": "8143693555e1304d92e9999b7e5c3489107c8eff40126183ad21429e133455a8",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '640' and '\\\\$640' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:6156": {
+    "record_hash": "bd27a5da91099b57ee32c8836065788f507102566be89a8cd6da5ace59410268",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '640' and '\\\\$640' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:941": {
+    "record_hash": "dd0e65984030868ba267ae608ea9cf88086f1262db0e56b633bb13e3dabb7b2e",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '480' and '\\\\$480' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:6466": {
+    "record_hash": "bd889082dd18dc4a068c983b1117ebf7c3336f24f5f814a76b1dfa092edb8fe0",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '480' and '\\\\$480' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:223": {
+    "record_hash": "f1282780397c3f981ef75a1b9ce0aa492b65527cf83f1862690490a898e30475",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '2' and '\\\\$2' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:6748": {
+    "record_hash": "c7eeecf258da26e4809efecb627418c67c63c07fef51c20fcbe7d6c055f78d8e",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '2' and '\\\\$2' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:4460": {
+    "record_hash": "986bd170ac1da6644b060c58e88661bbfdb0e8d004d8f4c423401f6deaf02c95",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '110' and '\\\\$110' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:6927": {
+    "record_hash": "96f3bd3b3bdbeb246c17bc7196b107d24630fd8c1a69ffa68082f47816420dce",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '110' and '\\\\$110' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:3213": {
+    "record_hash": "4a3ce0a32aebd9529d447fde3c7e78cb99bf6b066aa789f65eaaa4104e1c2222",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '340' and '\\\\$340' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:7111": {
+    "record_hash": "bee545b38e565b1db2be8f4ca03731006553e811605705b50850c8ff5db8bda5",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '340' and '\\\\$340' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:58": {
+    "record_hash": "fc971becaf4b9b920318218d3ba42289fc8ed50b1bffc48ec6c50f3649d300c0",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '320' and '\\\\$320' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:7330": {
+    "record_hash": "2d7018178c99e848cc1f7ec42362616def25663ca9d640723c8b0980adf6ec2b",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '320' and '\\\\$320' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:5496": {
+    "record_hash": "8c28963ba47bfe3f0bd628bee8bc09c57a5fdb76bb4c26a4829bda6972a320a6",
+    "decision": "retain",
+    "reviewer": "AI-assisted fresh-record mathematical and dimensional review",
+    "evidence": "There are10-3+20-18+2=11 passengers plus the explicitly present trolley driver, giving12 people."
+  },
+  "numina:7609": {
+    "record_hash": "d5bd5e7ca0e780b466999962ddca81e6bd565289bd1971c6cbf008fbcebe1965",
+    "decision": "exclude",
+    "reviewer": "AI-assisted fresh-record mathematical and dimensional review",
+    "evidence": "Counts11 passengers but omits the explicitly present trolley driver when answering total people."
+  },
+  "gsm8k:3381": {
+    "record_hash": "96b51f4c6f89f20fd90724fd5a1f2515703d7d7ddfe36b3104b71fcdab5a0b18",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '85' and '\\\\$85' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:7624": {
+    "record_hash": "dc1f2d195429d4fbfb12866fd4ceefcea8ccfdfd74b57cbaa7b416952275347e",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '85' and '\\\\$85' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:5854": {
+    "record_hash": "e37578beb5d69913ed42169feedb876ddce7a6b57070c5f6fad561d3c11f9c3d",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '305' and '\\\\$305' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:7946": {
+    "record_hash": "71b9116e1f4f20b4c2ea971b4ecf72f107f4e5862b294e80a3aab960bf9dc9c1",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '305' and '\\\\$305' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:7201": {
+    "record_hash": "a5236b5f3c2b7b1af23d0161f2fde57f4fe9d996582f35ebd3999d5fc2430994",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '120' and '\\\\$120' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:8463": {
+    "record_hash": "2488ab496cdb8b280e46812d2c36b21d0e449709514e36117ca50f27b8237212",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '120' and '\\\\$120' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:5601": {
+    "record_hash": "0c6e74eea8afcb219f3c2a7a08a22f4d0fd571537d9589230c5b087c3bc36fc0",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '24' and '\\\\$24' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:8809": {
+    "record_hash": "f24a2f776a427f10cc28e6de29c03a3bc0e6f7b177dca8e1765a17dd9998e739",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '24' and '\\\\$24' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:3074": {
+    "record_hash": "e46ad7127387caccc706dcee2581bb6b169ae1240f9231ecc8356e24c1b8f4ab",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '25' and '25\\\\%' are equal by exact Fraction arithmetic; second source adds explicit percentage notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:9154": {
+    "record_hash": "0130c8560f2d9cecf906dfd90f201fc387961633bfca7bdf89ee3459d6ae2fa0",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '25' and '25\\\\%' are equal by exact Fraction arithmetic; second source adds explicit percentage notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:4145": {
+    "record_hash": "769fea63f473c52d6b67189092077cffeb203fbd8f6cb6978d5b8149f6e92047",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '3000' and '\\\\$3000' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:9309": {
+    "record_hash": "42c0da2494064fb8c1255b963af3a0e0c502cb7e12d8f63df323417725a82bc6",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '3000' and '\\\\$3000' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:2269": {
+    "record_hash": "15cc3faf7486d7492b29e5f86f55107c4a91bb6c488f73511c2680f97c15e68d",
+    "decision": "retain",
+    "reviewer": "AI-assisted fresh-record mathematical and dimensional review",
+    "evidence": "Day3 absent40; day2 absent80; day2 present200, day1 present160 so day1 absent120; total240."
+  },
+  "numina:9394": {
+    "record_hash": "34f824fbe6bdbc19412ca39c86f073905f15005dcc4ba448014ed3c77ac5d9d3",
+    "decision": "exclude",
+    "reviewer": "AI-assisted fresh-record mathematical and dimensional review",
+    "evidence": "Sets first-day attendance equal to second-day attendance, omitting the stated difference40; correct absent total240, not200."
+  },
+  "gsm8k:33": {
+    "record_hash": "24b44739d7fb09137d1ea4a8ca5556406804e45867910d40788f70cdaaebdaf6",
+    "decision": "exclude",
+    "reviewer": "AI-assisted fresh-record mathematical and dimensional review",
+    "evidence": "Combines counts in cups and teaspoons as a single unlabeled scalar34. Do not teach dimensionally inconsistent addition as a physical quantity."
+  },
+  "numina:9588": {
+    "record_hash": "9ef2fdb7cf79abcfd51e7a4ef683c2f91a72c53a09527ded241c6fbf26b1e764",
+    "decision": "exclude",
+    "reviewer": "AI-assisted fresh-record mathematical and dimensional review",
+    "evidence": "Explanation correctly distinguishes26cups and8teaspoons but final field26 omits salt; question does not specify a common-unit scalar target."
+  },
+  "gsm8k:167": {
+    "record_hash": "6e9edb86f0a81b41dfe1c274a132401aa2ce19e054262c0a2fae613cd9c9998c",
+    "decision": "exclude",
+    "reviewer": "AI-assisted fresh-record mathematical and dimensional review",
+    "evidence": "New length2*60*1.6=192min; cost100/min; total19200. Source incorrectly states192*100=1920."
+  },
+  "numina:10551": {
+    "record_hash": "e26c9312e4d3e5a7c9e3d65abe69e6376ce665d360eacd1f087f15048cf7289d",
+    "decision": "retain",
+    "reviewer": "AI-assisted fresh-record mathematical and dimensional review",
+    "evidence": "192 minutes at100 dollars/min gives19200 dollars; final answer and explanation agree."
+  },
+  "gsm8k:6693": {
+    "record_hash": "caaefe28539543fa7bce0a4b7d4896ffdb3472fe351c19cd4e020cb13a56c9e7",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '324' and '\\\\$324' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:10565": {
+    "record_hash": "a56af7de89d089f33874d0240f34261392788590736a9c3d5bae8512508abecf",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '324' and '\\\\$324' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:1493": {
+    "record_hash": "4d3d756fcfdbf9ba1619fa8ea421b09df118cd62d10bce2280e978478133f100",
+    "decision": "exclude",
+    "reviewer": "AI-assisted fresh-record mathematical and dimensional review",
+    "evidence": "Remaining-leg speed and restaurant-stop duration are unspecified. Four hours requires an unstated constant-speed assumption and excludes stopping time."
+  },
+  "numina:10573": {
+    "record_hash": "fc19345222c3f5f985eb9bd590f7e7d8aa26dd90772d9c2cc738fbaaa248187f",
+    "decision": "exclude",
+    "reviewer": "AI-assisted fresh-record mathematical and dimensional review",
+    "evidence": "Explanation notes missing speed but final field300 is remaining miles, not total travel hours."
+  },
+  "gsm8k:1963": {
+    "record_hash": "02ab6e40f18fc120522bfeffba81b55e235a81f12569bc3b233af3f723095744",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '1152' and '\\\\$1152' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:10801": {
+    "record_hash": "493aad5d3c71e9042891fd52190fa386ee9bfb9848c583aeab8c0e456461d5e6",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '1152' and '\\\\$1152' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:5070": {
+    "record_hash": "84be5a59efacf6b649917b68a943d2d96a8175d84270f65d65111bf9f13da977",
+    "decision": "retain",
+    "reviewer": "AI-assisted fresh-record mathematical and dimensional review",
+    "evidence": "Charlie+Susan+Sarah+4friends+8living-room people=1+1+1+4+8=15."
+  },
+  "numina:10883": {
+    "record_hash": "3809b2ae0064e4cd3a801c4e14f055f3aa1ea4b8fb571503d0f5775a4ef6530d",
+    "decision": "exclude",
+    "reviewer": "AI-assisted fresh-record mathematical and dimensional review",
+    "evidence": "Incorrectly counts2existing people+Sarah+4friends as6 rather than7; final14 should15."
+  },
+  "gsm8k:3270": {
+    "record_hash": "cabc227b24d91ad406122605f2781e0b214e6be6adf47d9863e1dde73caeb14d",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '59' and '\\\\$59' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:11072": {
+    "record_hash": "e62f8d559b09c89c2045285d01be03d470a92cbf3de187075e2faf81c12c53bc",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '59' and '\\\\$59' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:3110": {
+    "record_hash": "5456590f228e8f610ede5fc0f7450a343ffc4dce32c33c7af7b34e66684abe19",
+    "decision": "exclude",
+    "reviewer": "AI-assisted fresh-record mathematical and dimensional review",
+    "evidence": "The14-year-old is outside children ages3-12 and requires an adult ticket. Three adults33 + two seniors18 + two children16 =67, not64."
+  },
+  "numina:11313": {
+    "record_hash": "03323dbac6cbabd2050431690e63d23f062a6787e0b27e05072f2210eb6c15b1",
+    "decision": "retain",
+    "reviewer": "AI-assisted fresh-record mathematical and dimensional review",
+    "evidence": "Correctly applies age brackets:3*11+2*9+2*8=67."
+  },
+  "gsm8k:2225": {
+    "record_hash": "487cf14f7497dd8efe1168bfba4916ea837b2cb6286d848fd9130c16fab75952",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '14400' and '\\\\$14,400' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:11771": {
+    "record_hash": "a42ef6217fecceb986b2c7491d73cf8a0053d33bdb349b62e8e95c8f709f3413",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '14400' and '\\\\$14,400' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:4973": {
+    "record_hash": "5623c08ee1072864da8b1c67c6c7a0b910a4bce605cf5ae40d9596cf6407f8a5",
+    "decision": "exclude",
+    "reviewer": "AI-assisted fresh-record mathematical and dimensional review",
+    "evidence": "Tuna comparison lacks an explicit referent, permitting900 or1100. In addition source prose says200*.55=100, an incorrect intermediate equality."
+  },
+  "numina:11860": {
+    "record_hash": "14577f7d7b4084d88925b9397a410db852f5e7610d0bfcae8644d07818255bbc",
+    "decision": "exclude",
+    "reviewer": "AI-assisted fresh-record mathematical and dimensional review",
+    "evidence": "Assumes twice as much tuna is relative to trout; question does not specify comparator. Do not select one interpretation silently."
+  },
+  "gsm8k:6164": {
+    "record_hash": "49225c6a3e92e370584c4f0afadeae72e6fede5b71c805606a9a04b40432ac10",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '11' and '\\\\$11' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:12150": {
+    "record_hash": "a80942631b1da4f488b7feb8161bbaeb197a63d53c50be043184078626e35d79",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '11' and '\\\\$11' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:168": {
+    "record_hash": "359181b3071d7f6e4fe7728d30d94c6839d830aca0b6b09ec2718b5179256889",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '54' and '\\\\$54.00' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:12212": {
+    "record_hash": "1e9d359611705bd17db1eaf2db05c21b4e9ed0baf65621280d5ffd640139ce0d",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '54' and '\\\\$54.00' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:5245": {
+    "record_hash": "6c858c95a375b0cc5bdfb6f6f037e0bc610ce9494c9f51fea55d2aba9ecbe30d",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '45' and '\\\\$45' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:12587": {
+    "record_hash": "4c0b5655389307d466147df914ec6565d52bd0868b817bfe6162eedc12c2a44a",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '45' and '\\\\$45' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:1175": {
+    "record_hash": "ddfb1eb7aabdfe89d9d5fc884ae172da8b499e3f67171292b7260664372e0d6d",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '30' and '\\\\$30' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:12911": {
+    "record_hash": "365112027e727f86c0b57dd3c25570cbc71853c0c2e52e826c0794e0ccea4553",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '30' and '\\\\$30' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:398": {
+    "record_hash": "85625da7599d5ac657b52752c7f4003510d09a9ba7e18ecb8779c4aff396318b",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '5' and '\\\\$5' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:12985": {
+    "record_hash": "1fd1feeaaebc8d84c32908a483c96ca571014022c647763429702055a518a94e",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '5' and '\\\\$5' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:294": {
+    "record_hash": "8ca9e87dc280210ccc2271923b99d44c8fb9ace7779b3bcc64fb110a8d203efe",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '50' and '\\\\$50' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:13373": {
+    "record_hash": "64e4c043ba6cbb6fb43b8e578f00223971e52f4a7e1fe5837b717b340e05431d",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '50' and '\\\\$50' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:5935": {
+    "record_hash": "089c3ff9539a3ae5c9e4d06add1e33982f3ae152ff404a5084c0dbe4efc20eff",
+    "decision": "retain",
+    "reviewer": "AI-assisted fresh-record mathematical and dimensional review",
+    "evidence": "Total distance30+36=66miles, driving66/44=1.5h plus0.5h visit=2h=120min. Response unit difference is explained explicitly."
+  },
+  "numina:13378": {
+    "record_hash": "0c6400a3302ac5d8c81bcac66ee0f232e21f71397b6d71d3ca17a2705477c496",
+    "decision": "retain",
+    "reviewer": "AI-assisted fresh-record mathematical and dimensional review",
+    "evidence": "120 minutes and2hours are the same total away time; both explanations state units. Exact prompt will be deduplicated."
+  },
+  "gsm8k:1198": {
+    "record_hash": "ffa32284530e9d5b81cc6b320b404564c0dd2df2838ce69184fcad70bbd4451b",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '40' and '\\\\$40' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:13384": {
+    "record_hash": "c9bb82332c0ba9a2b8be899cfa8325b45be838c4dd36b524f4eec9a0978394bf",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '40' and '\\\\$40' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:3417": {
+    "record_hash": "f4c754f1c8532df05412aebefaa84c9f35fea7115ee4d8e9618fe41d28b8e179",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '35' and '35\\\\%' are equal by exact Fraction arithmetic; second source adds explicit percentage notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:13536": {
+    "record_hash": "bc089b51ef14295432acae280fd5870e728928cef3937e958326d327cb14f2f6",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '35' and '35\\\\%' are equal by exact Fraction arithmetic; second source adds explicit percentage notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:923": {
+    "record_hash": "ce2b153df722218c894e1adcc01b851902a803f365e62374ad4120da9485de26",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '2240' and '\\\\$2,240' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:13562": {
+    "record_hash": "f4e1e00a0bf963bb00181d02cdc635612b30ea2062a46fe72cb63ad31ed803aa",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '2240' and '\\\\$2,240' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:885": {
+    "record_hash": "21225480b3f3cd61e5d3b288ffe08b83bdc600880e700ae4973aacff8a9186a1",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '730' and '\\\\$730' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:14229": {
+    "record_hash": "32a57b5b8f06a8b11af96cdd3398d03426cc661daa0a97deeba625fccd974ee2",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '730' and '\\\\$730' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:5141": {
+    "record_hash": "f58ceebe8515d7c774b6af9efd41a378c48ddb2df5c01f5f5a93b329088d0234",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '78' and '\\\\$78.00' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:14536": {
+    "record_hash": "4ff2f5cc39d571da3e440a7617959c290478dd6e185bf2cddccaf305cffd91aa",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '78' and '\\\\$78.00' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:1226": {
+    "record_hash": "28a1757ea34a98de9404b267240efd667c06937d9af6d7e324292daf2ac5e72e",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '565' and '\\\\$565.00' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "numina:14849": {
+    "record_hash": "0406e77306ed51f430162a6c071fd72c6791fdd69dd0a703d9efc3679f4e3f71",
+    "decision": "retain",
+    "reviewer": "AI-assisted response-equivalence review, not a claim of complete explanation verification",
+    "evidence": "Exact same normalized question. Numeric values '565' and '\\\\$565.00' are equal by exact Fraction arithmetic; second source adds explicit currency notation already established by the question. Retain numerical-equivalence decision for deduplication; source explanation audit remains separate."
+  },
+  "gsm8k:3980": {
+    "record_hash": "92d9403e77465bfb990b84f52e394d4f4090855a549e580a63ccac387015d117",
+    "decision": "exclude",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "evidence": "AMBIGUOUS: three times more can mean four times as many, while source uses three times as many. Exclude rather than teach an unqualified ambiguous multiplier."
+  },
+  "gsm8k:3621": {
+    "record_hash": "2361fe35c3fdbca8d30a97650858870521f74be1cf2d3a2aa21d4072622ebf9c",
+    "decision": "exclude",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "evidence": "AMBIGUOUS: exact monthly wage7600 assumes exactly four weeks per month, not provided. Retain raw but exclude the unqualified monthly target."
+  },
+  "gsm8k:474": {
+    "record_hash": "982307d322ebd5d06cc27c85e0df15286ca4144419e16ec5fef70fdb9a7f2fb1",
+    "decision": "exclude",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "evidence": "WRONG: one-third of18 is6 mango; orange12, not source6. Explanation uses two-thirds for mango despite one-third in question."
+  },
+  "gsm8k:1055": {
+    "record_hash": "ab7692f0a709b522e3ac519159cad49ca467a5b8fd94c67bd0c6b26516a5e00f",
+    "decision": "exclude",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "evidence": "FACTUAL CONTEXT ERROR: New England is a multi-state region, not a state. Arithmetic3.5million is consistent but do not reinforce both-states wording."
+  },
+  "openmath:5608": {
+    "record_hash": "5ec26af532f496c0274e4d4a83c2696b046620266deb6d764467a05f09408e28",
+    "decision": "exclude",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "evidence": "INCONSISTENT AXIOMS: with y=1, recurrence requires (x-2) circle1=x+1, while identity requires x-2. No operation on all reals can satisfy these rules."
+  },
+  "openmath:3530": {
+    "record_hash": "f1d47b25dcc74f5d1f693d1ca2f6b7c26121ce69fb7507e833b0d5ccfbc87fae",
+    "decision": "exclude",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "evidence": "INVALID PROOF STEP: lying between n^2 and (n+2)^2 does not exclude the intervening square (n+1)^2. Final1 may be correct but supplied justification is insufficient."
+  },
+  "openmath:5578": {
+    "record_hash": "808154fb597eada99828b128e02bf2e3b2e041870373542f198a682be6f8a4c2",
+    "decision": "exclude",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "evidence": "INCOMPLETE MULTI-QUESTION TARGET: solves the first x-y=2 but ignores the second explicitly included problem."
+  },
+  "openmath:3925": {
+    "record_hash": "88112f48c6ca3eec8314206ea3e3e9ee6e8f9a194e87fa2e2868e61e94d20179",
+    "decision": "exclude",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "evidence": "INCONSISTENT COLOR REQUIREMENT: four colors each used once on an opposite-face pair needs four pairs, but a rectangular solid has only three. Source instead silently uses only three colors."
+  },
+  "numina:6257": {
+    "record_hash": "dada37a0ee784d8cd89ddc49117c8b527fc61c236e3da171d6d13728f9d9fc30",
+    "decision": "exclude",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "evidence": "CORRUPT FINAL TARGET and answer leakage: derivation yields plus-or-minus2 but response is malformed \\2; prompt already contains answer."
+  },
+  "numina:5474": {
+    "record_hash": "7c176d91ec2c57735e310a212763af40045e20d24d16671fba939cabef6e2a49",
+    "decision": "exclude",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "evidence": "MISSING EXPLANATION: supposed reasoning is only an answer; original geometric ratio notation is also incomplete."
+  },
+  "numina:11460": {
+    "record_hash": "1354d44ea6be0f4f6b70b5d5c28461bb060d6732225ef057f681aa4786dd7ff3",
+    "decision": "exclude",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "evidence": "MISSING EXPLANATION: two final trapezoid ratios only, not a worked educational solution."
+  },
+  "numina:3701": {
+    "record_hash": "9fc53bf669465cb0df8e100a057b939fcef1b04fa42240688a743cf76f85d13f",
+    "decision": "exclude",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "evidence": "AMBIGUOUS: ratio64/16=4 is times as many; times more can instead denote increase ratio3. Do not teach an unqualified ambiguous comparison."
+  },
+  "numina:10692": {
+    "record_hash": "3308fc19c58534998b2f3e3333c6e6f708846cc31147b0050f34e305e25f923a",
+    "decision": "exclude",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "evidence": "MALFORMED RECORD: instruction is already a solution rather than an actual posed question, with final answer missing variable names."
+  },
+  "numina:9558": {
+    "record_hash": "c4b1e4b888c9d51997705833d0b208e9dddd21f9786880a969c6d6df21b343b0",
+    "decision": "exclude",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "evidence": "MISSING EXPLANATION: only source answer x729,y20736 is supplied, no derivation for the unusual log/GCD premise."
+  },
+  "numina:150": {
+    "record_hash": "66d4ad2d394a853d0fca6c4064c74e5a092cab986bd9318c0bcf97137842ff4c",
+    "decision": "exclude",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "evidence": "MISSING EXPLANATION: only answer count5 and minimum56, no counting proof."
+  },
+  "numina:12353": {
+    "record_hash": "c3991ad20efcb099a534aec363bab7384fa67cded7205289d636d5685072dde5",
+    "decision": "exclude",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "evidence": "AMBIGUOUS TIME ORIGIN: solution treats3.6hours as since raft departure, whereas question can mean since boat departure or turning. Current speed4 relies on unstated timing."
+  },
+  "numina:7231": {
+    "record_hash": "60be59623cc6f1fd26a7fddf3b1e368c503f2b164ce00c52a7096cd403303adc",
+    "decision": "exclude",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "evidence": "CORRUPT EXPLANATION: essential comparison symbols/inequalities have disappeared, although optionC itself is true. Do not use malformed reasoning as a target."
+  },
+  "numina:5444": {
+    "record_hash": "ee97065ea485e5e3bdc13e50d89e18a2eed99794d238af56b50484427da46336",
+    "decision": "exclude",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "evidence": "RUBRIC CONTAMINATION: mathematical proof252 is sound, but appended grading-rubric sentences are not an educational answer. Preserve raw, omit this adaptation target."
+  },
+  "arc:749": {
+    "record_hash": "f5161029d8e224a4fbe09aa4a0688567de8df58ae55a00504652eee144147486",
+    "decision": "exclude",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "evidence": "AMBIGUOUS BEST ANSWER: a station model is specifically designed to encode listed meteorological variables for quick reference; a table is also usable. Exclude this uncertain source key rather than treating it as unquestionably correct."
+  },
+  "mbpp:5": {
+    "record_hash": "24441d069c86a36b1d77ed4e0871ec55ecb74836b94ec42c2347235183168fbb",
+    "decision": "exclude",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "evidence": "WRONG CONTRACT confirmed in WASI: for abc123 and regex \\d+, returns the pattern rather than matching substring123. Supplied literal-pattern tests miss this defect."
+  },
+  "mbpp:16": {
+    "record_hash": "da14e02c7efaf0ab683062c4d29a9a31c6ce66949bb9aa41f81845a481754f2b",
+    "decision": "exclude",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "evidence": "WRONG CONTRACT confirmed in WASI: for[2,6,3] DP returns3, though2and3 are not divisible and largest pairwise-divisible subset has size2. Sorted-source tests missed the unsorted counterexample."
+  },
+  "gsm8k:4027": {
+    "record_hash": "fe0e20c784a01f48f72334a1ae94e051e0dc151dfaa5d527b0722670a21f5cce",
+    "decision": "exclude",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "evidence": "BAD EXPLANATION: correctly identifies five cheesecakes but then calls2*5 boxes the quantity to make four cheesecakes. Final4 crackers is correct, but intermediate task count is contradictory."
+  },
+  "openmath:8683": {
+    "record_hash": "4451a3f92c2408f699c89391888edfccfb5ac5e1a95962130bda4aa16f659ebc",
+    "decision": "exclude",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "evidence": "SOURCE ARTIFACT: mathematically30, but prompt contains unrelated generated-response closing sentence. Exclude contaminated target instead of silently editing it."
+  },
+  "openmath:9886": {
+    "record_hash": "c6290a7c419515badb34487bf1785703f958b99428a504c3f4bc9d2ca2d90b3c",
+    "decision": "exclude",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "evidence": "AMBIGUOUS DOUBLE COUNTING: states six throws, then doubles the corresponding distance by adding unstated return throws. Wording of each throw returning to original position does not define twelve15m legs unambiguously."
+  },
+  "numina:9750": {
+    "record_hash": "15ca53432c0e8c837804383c8bf91e3ba1991b944819c8dd51dcf26cb4a4e1d5",
+    "decision": "exclude",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "evidence": "INCOMPLETE FINAL ANSWER: both subtasks solved3350and2175, but extracted final response includes only2175."
+  },
+  "numina:12455": {
+    "record_hash": "df6c81bb786a6d4b7af5cfeed48eef1c44b73c6904d87de5c727e54b2accce66",
+    "decision": "exclude",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "evidence": "UNIT ERROR: nine pairs of socks contain18 individual pieces, while each pair of pants is one garment. Total6+28+10+18=62pieces needs13loads, not11. Source treats sock pairs as individual pieces."
+  },
+  "numina:11559": {
+    "record_hash": "73ee3411b50d9347efef69f8082316e453020519aaa021fe379c158041ab4c4b",
+    "decision": "exclude",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "evidence": "WRONG COMPLEX ARITHMETIC: (2+i)^2=3+4i; conjugate3-4i. Source flips the sign prematurely and returns3+4i."
+  }
+}

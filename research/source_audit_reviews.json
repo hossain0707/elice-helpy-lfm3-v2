@@ -1,0 +1,1347 @@
+{
+  "gsm8k:3980": {
+    "record_hash": "92d9403e77465bfb990b84f52e394d4f4090855a549e580a63ccac387015d117",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": false,
+    "evidence": "AMBIGUOUS: three times more can mean four times as many, while source uses three times as many. Exclude rather than teach an unqualified ambiguous multiplier.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "gsm8k:6186": {
+    "record_hash": "e428e6f9a5f9b75fa06d6ef14bb28dce8b4545e7c172b23f2213e3b1a525f4b0",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "32+5=37 now; seven years earlier30; half+5=20 then; Jim now27, in two years29.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "gsm8k:6250": {
+    "record_hash": "f0552b3a1e64189d1a5072e1ff71c801b9b2d110bc65ad931b5212eae09e4c69",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "1.5*60+2*45=180 miles; explanation preserves both legs.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "gsm8k:3039": {
+    "record_hash": "6d2ad2f4a125329005fe252514efb12a78370a10a3bbd16405a2a51256bc9df1",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "Three40A loads total120A and twice aggregate starting load240A. Source gives the conservative simultaneous-start requirement, not a complete real installation design.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "gsm8k:3864": {
+    "record_hash": "57aa6867db95df52474f33b434c96265e648a6efabf568e890c1719a63c0427f",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "20*(1-2/5)=12 cookies.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "gsm8k:7287": {
+    "record_hash": "79aa7de7fca65088aaa646b9c7d7d232e0b554be45bae506aa13e597ad316113",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "Kevin=(16+5)/3=7; Nicole11; difference16-11=5.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "gsm8k:7058": {
+    "record_hash": "b315182cdef55cb800dfb82b7f29b98555afaa2c5de3e87be8e04758f5d2aac8",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "Excludes Nellie herself as asked whom she played with:6+8+22=36.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "gsm8k:1563": {
+    "record_hash": "b7d0c834dd81bba0f8d587683d95d1ec4422b829a6a60fcb43f3a40c22d15f2c",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "Matthews60; Aaron240; Marovich270; total570.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "gsm8k:3621": {
+    "record_hash": "2361fe35c3fdbca8d30a97650858870521f74be1cf2d3a2aa21d4072622ebf9c",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": false,
+    "evidence": "AMBIGUOUS: exact monthly wage7600 assumes exactly four weeks per month, not provided. Retain raw but exclude the unqualified monthly target.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "gsm8k:1766": {
+    "record_hash": "93a9efa075b345ea09e2b898bae51f5a1dda1c1326b9cbfe28e23f4d9a4a7b42",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "45*(1+2.4)=153 necklaces.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "gsm8k:6885": {
+    "record_hash": "5fe671c034c5c6fa82302c1ccc8d4d911c4bef6e60da8c661dbe54498bf853b9",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "4*20*300=24000 sticks.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "gsm8k:4885": {
+    "record_hash": "a281d21cfd1fc989b4aff0d679ef9f624ef027d791332353639d3721b6b1fd11",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "1600*(1-.75-.2)=80 saved; percentages refer to whole pay.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "gsm8k:1513": {
+    "record_hash": "81071486774a5bc31444eb1233f76b7cc15abe7989b3d33b15d7f1b2c4db78ff",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "Rabbit8/2=4; dog3*4=12.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "gsm8k:1782": {
+    "record_hash": "03ae68c23db9e1a7d7bb523be7a59864f1045a065ceadd25372406630a74509d",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "Pizza18+3*9=45 dollars.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "gsm8k:1920": {
+    "record_hash": "df83f46ea8d9e00b5aabb580cced0e0b6b3e2109fdfd2438b10f5f4854d53e37",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "15-4-2-2-5=2 slices.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "gsm8k:7206": {
+    "record_hash": "705110cc43e05048b40903cf99d23d838293d65ad39afb495e90c84ee17046f6",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "Remaining fraction .5*.2+.5*.5=.35;28/.35=80.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "gsm8k:474": {
+    "record_hash": "982307d322ebd5d06cc27c85e0df15286ca4144419e16ec5fef70fdb9a7f2fb1",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": false,
+    "evidence": "WRONG: one-third of18 is6 mango; orange12, not source6. Explanation uses two-thirds for mango despite one-third in question.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "gsm8k:1055": {
+    "record_hash": "ab7692f0a709b522e3ac519159cad49ca467a5b8fd94c67bd0c6b26516a5e00f",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": false,
+    "evidence": "FACTUAL CONTEXT ERROR: New England is a multi-state region, not a state. Arithmetic3.5million is consistent but do not reinforce both-states wording.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "gsm8k:2369": {
+    "record_hash": "e2e3128827e2ff5a79039cf05bb345829bf8383007140375931729a2b7dc9742",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "14-day500 plus6*50=800; total20days.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "gsm8k:6693": {
+    "record_hash": "caaefe28539543fa7bce0a4b7d4896ffdb3472fe351c19cd4e020cb13a56c9e7",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "Steady-state haircut interval(9-6)/1.5=2months;6cuts at45*1.2=54 gives324/year.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "gsm8k:1832": {
+    "record_hash": "849a8d45a50e8aaa487723971e41ad76837fab4924e6006b127da68ca1bed644",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "Other balls20+25+40+30=115;145-115=30.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "gsm8k:1534": {
+    "record_hash": "9c9e0c6122795098ef73acd5cfb27395453c7668257c7653119aab8f76099e47",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "Adult fraction.65;104/.65=160 total.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "gsm8k:3469": {
+    "record_hash": "7dc4770cf4e3fb8bd56ef8238c7bff83a1e8322df570d92019816ff2b7927106",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "Junior20; combined30; Wolverine60.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "gsm8k:1874": {
+    "record_hash": "db2cb1fd46dd443cdde06da6411e1bd343bfae4f105973048576035ce01da2d7",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "45-12-9-7=17 boxes.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "gsm8k:2303": {
+    "record_hash": "93a9be9e57c1ba83eaee1325c79b4d8e6c326cea2f4fca15fb9e0b31abcd046b",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "Randy6/2=3; Cynthia4*3=12.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "gsm8k:1540": {
+    "record_hash": "f983cf901eca0aa84296479ef438c9c66ec8ac2dfea7c8a4bee2465a5f03fad3",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "Annual compound interpretation10000*1.2^3*3*1.15=59616, and year-by-year explanation explicitly supplies that interpretation.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "gsm8k:2654": {
+    "record_hash": "6aabb6ce441ebaf6de68924983228f348f51b815f45532cb19245e75a3411351",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "(55-10)/(1+4)=9 apples each.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "gsm8k:1839": {
+    "record_hash": "196a46295de6ed111bde3d78d23b57ddd3420d7b38bfa9a05e7ac784b458492e",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "Elephant6000lb; donkey10%=600lb; total6600lb.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "gsm8k:1237": {
+    "record_hash": "d5a2591f7324dc8484e426ec077c9f1dd19ff159948a6320ccc31a119bc5cd4c",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "SUV35+truck30 leaves35;35/5=7 cars.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "gsm8k:7012": {
+    "record_hash": "e5941784e48bb061b9f911a608027683f4f6d981c6f98531ec710a8f50e05289",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "6*3*8*5=720 dollars.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "openmath:5180": {
+    "record_hash": "f5cf61c3930b56e6ef372308357446d3aae8dd032789a240023492f0a4052f8f",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "8*1.25+4=14 days.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "openmath:6812": {
+    "record_hash": "85cb8d6009a6b9537e8f898f7b424ba223d7e8c69f10dec587c1150e3c1b17e4",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "Lily8+3=11; Ava11-5=6.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "openmath:5608": {
+    "record_hash": "5ec26af532f496c0274e4d4a83c2696b046620266deb6d764467a05f09408e28",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": false,
+    "evidence": "INCONSISTENT AXIOMS: with y=1, recurrence requires (x-2) circle1=x+1, while identity requires x-2. No operation on all reals can satisfy these rules.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "openmath:471": {
+    "record_hash": "42252ecbd2431c39d6080e5009275af13e695bc04254c02153a075c31c1ae3f2",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "15*6=90; remaining18 buys6scarves;6-5=1missing.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "openmath:9823": {
+    "record_hash": "0341812b90c9445b27e662908a9edb3585b08cd1c7e429115af7d5a6db05ce02",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "Sum of five multiples4 has remainder0; one possible remainder, so count1.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "openmath:6045": {
+    "record_hash": "84d8c95531e5e0f76ca5013633792b2b5a328c40e91ce4d298320660c78920d4",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "Hourly earnings x*y; required hours3000/(xy), for positive earnings and speed as implicit in earning/driving.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "openmath:13033": {
+    "record_hash": "fc9ab0a5f3848d80da320b5583511d9e8895fe00db6a92223970ea2c6b99d2ee",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "36 ordered fair independent outcomes,6 equal;30/36=5/6.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "openmath:4243": {
+    "record_hash": "3136288a63c0d5356c81bf1acb7bfe271812892474e5ca2b5a55c54c3ab25614",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "4*12+48/3=64 cookies.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "openmath:6044": {
+    "record_hash": "487d10a57829d5edf7065bac467c0f5a99a2215306888c847d79b61c28394701",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "Under the stated proportional capacity model,48/16*50=150; no claim of arbitrary real box packing.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "openmath:13702": {
+    "record_hash": "1027793ea059a927cc3cabeef4449780762d104e9cd34686fc453ac43e5941d6",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "2x+5=11 implies x3; extra original-problem boilerplate does not change the equation.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "openmath:3530": {
+    "record_hash": "f1d47b25dcc74f5d1f693d1ca2f6b7c26121ce69fb7507e833b0d5ccfbc87fae",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": false,
+    "evidence": "INVALID PROOF STEP: lying between n^2 and (n+2)^2 does not exclude the intervening square (n+1)^2. Final1 may be correct but supplied justification is insufficient.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "openmath:5578": {
+    "record_hash": "808154fb597eada99828b128e02bf2e3b2e041870373542f198a682be6f8a4c2",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": false,
+    "evidence": "INCOMPLETE MULTI-QUESTION TARGET: solves the first x-y=2 but ignores the second explicitly included problem.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "openmath:6817": {
+    "record_hash": "6aa7015a8725b1dec4328f737720b2b186f0277f031aab8921faf907cdffa26f",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "Derivative4y+12=0 gives y=-3; second derivative4>0.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "openmath:5031": {
+    "record_hash": "46fbd0597744e49cb0af7508dff5fe4208cd4efdfb1943726621b9f6df3b3548",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "Under explicitly supplied hypothetical scoring,3*1+2*2=7. Not treated as a claim about standard soccer rules.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "openmath:10813": {
+    "record_hash": "641b01eafed4538a1306626df5992afa720aedbb47103bba8a322dd488b0912b",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "Smallest consecutive positive even sides2,4,6,8 sum20 and satisfy largest8<sum others12, so a quadrilateral exists.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "openmath:3805": {
+    "record_hash": "8792236518a27567d324d78f473174e31b8922b1cb69b4d753a423d010de822d",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "4+54/999=4050/999=150/37; intermediate equalities all preserve value.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "openmath:3322": {
+    "record_hash": "94aad4e1574d01dc0ab2f4be6369c446e2a541ab00e87327441fedec547d9cd2",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "Explicit instruction uses nine31-day months;9*31*65=18135.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "openmath:10010": {
+    "record_hash": "2e1054b9e0d8802dfcdc76d021972fda8f71e83760a6efd0ee54b2ad546641d2",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "9!*5!*2!/(8!*6!)=9*2/6=3.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "openmath:12242": {
+    "record_hash": "ef6d009f53b53ad8096f7df7c214cdd30c1d9830393defc2e70a212b49f68b81",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "Required fourth score4*80-(81+72+79)=88, attainable under100.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "openmath:10489": {
+    "record_hash": "675246d9063792a94402890221ede5c3a2dceff27cc6f145679b76f3d1f24ccc",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "9/3+4-12+3*4=3+4-12+12=7.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "openmath:5053": {
+    "record_hash": "00a75a6116e0f7f5a5615da0e150e4ac6e398da9e23bafa90424e445c8909078",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "n congruent3 mod12 implies2*n^2 congruent18 congruent6.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "openmath:9035": {
+    "record_hash": "f380ce206235e0c06b015a9db681a24d2d8ed94b10c976927968766e06518690",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "Grouping gives(3x^2-4)(x-2), irreducible quadratic over rationals; expansion recovers the original cubic.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "openmath:3565": {
+    "record_hash": "ae6b24baef91ccd0e5e2787be8e9b82454c10e43febc05c4d69f7cc3902d3667",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "300 strawberries/pint*2pints/quart*8cakes=4800.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "openmath:6494": {
+    "record_hash": "185724002395df8ab6f42f01549ce34e144b582ab5d780cc8d7ecfa562498159",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "Under ordered independent eight erase cycles, each3!=6;6^8=1679616.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "openmath:3925": {
+    "record_hash": "88112f48c6ca3eec8314206ea3e3e9ee6e8f9a194e87fa2e2868e61e94d20179",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": false,
+    "evidence": "INCONSISTENT COLOR REQUIREMENT: four colors each used once on an opposite-face pair needs four pairs, but a rectangular solid has only three. Source instead silently uses only three colors.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "openmath:11598": {
+    "record_hash": "aeb9ca3207453de1d627560cb63bd2a353fb60a2444e9ba90e872cb698f57e92",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "Multiples153through297 inclusive: (297-153)/9+1=17.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "openmath:7333": {
+    "record_hash": "b12ecb894769e0ace5afa0fd7914f2de9bc9e030708bb41e1a82239f13fac5af",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "Uses given hypothetical map scale62*20=1240km; not a geographical measurement claim.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "openmath:374": {
+    "record_hash": "8ec2c765b7b6c5dba43bfd5cd075df429a8fd8d4b31d08595a37598c975e665b",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "Numbers28and22 satisfy sum50/difference6; product616.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "openmath:5168": {
+    "record_hash": "4250eefca452d0abb7173794da8c3a18da37d91fd1bb2163ff6c0ffc8df44fbe",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "Net replacement cost75*(8-3)=375.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "openmath:13215": {
+    "record_hash": "8ca73c525579c717b1447f1408e47bf94573fe5b9c257c861943580d769b2686",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "(csc+cot)(csc-cot)=1; reciprocal7/3 is3/7.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "numina:6257": {
+    "record_hash": "dada37a0ee784d8cd89ddc49117c8b527fc61c236e3da171d6d13728f9d9fc30",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": false,
+    "evidence": "CORRUPT FINAL TARGET and answer leakage: derivation yields plus-or-minus2 but response is malformed \\2; prompt already contains answer.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "numina:5474": {
+    "record_hash": "7c176d91ec2c57735e310a212763af40045e20d24d16671fba939cabef6e2a49",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": false,
+    "evidence": "MISSING EXPLANATION: supposed reasoning is only an answer; original geometric ratio notation is also incomplete.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "numina:8473": {
+    "record_hash": "56464890b387226512c4b7b7fe3e8f6fd352ed17df4e6875e06f6b382191e923",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "Tower120 minus house+bridge65+45=110 gives10.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "numina:11460": {
+    "record_hash": "1354d44ea6be0f4f6b70b5d5c28461bb060d6732225ef057f681aa4786dd7ff3",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": false,
+    "evidence": "MISSING EXPLANATION: two final trapezoid ratios only, not a worked educational solution.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "numina:10953": {
+    "record_hash": "a6c25fb18c54491a479b2ceedc70ce23a311f95ef7e2a66c015adb4118e240ed",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "54remaining+12given=66 initially.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "numina:3701": {
+    "record_hash": "9fc53bf669465cb0df8e100a057b939fcef1b04fa42240688a743cf76f85d13f",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": false,
+    "evidence": "AMBIGUOUS: ratio64/16=4 is times as many; times more can instead denote increase ratio3. Do not teach an unqualified ambiguous comparison.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "numina:13725": {
+    "record_hash": "b0702461571e4950c5358177018f01ef7e1a81eff4c58e799b95fa31d6306ba0",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "Same harvest on24ha instead27ha implies per-hectare yield ratio27/24=1.125 and12.5% increase.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "numina:6412": {
+    "record_hash": "c32d6b38f1846c7ff42a697d139b29bc032e75bf438ca85536f83edf42feb8fc",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "For x>=0 derivative2x+2>0; minimum3 attained at0; range[3,infinity).",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "numina:13176": {
+    "record_hash": "583bbe33291d2e408d6a02f164af118c5a8e70f4a061c9678dee064aee03303b",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "(1+2i)(1-i)=3+i; a+b4.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "numina:12057": {
+    "record_hash": "91681e255eeaae634d770fcd783ea87bf5ba2f61f8526f6567f44feef19b3087",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "Letu=theta-pi/6; cos(pi/3-2theta)=cos2u=1-2*(1/3)=1/3.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "numina:13893": {
+    "record_hash": "a93905a8f79737d7561a05345fdb79b4190a8d679dac9a8a8921cf7037e8875d",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "Bulbs3*8+12=36 plus24remaining=60 initially.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "numina:7105": {
+    "record_hash": "c151c9cca9f079b530e96499e9a6cfaac8ba92e51d105931d68d49fadede3c3d",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "Eliminate cos: x+3y-1=0 with cos range[-1,1] givingx[-2,4], optionC. Unusual overset markup remains readable.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "numina:5423": {
+    "record_hash": "73a4742a8ada3d86dbf33d4e7121850f69dfa89d5e018f7de53ff2634ab68c9a",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "z=2i/(1-i)=-1+i; modulus sqrt2.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "numina:10692": {
+    "record_hash": "3308fc19c58534998b2f3e3333c6e6f708846cc31147b0050f34e305e25f923a",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": false,
+    "evidence": "MALFORMED RECORD: instruction is already a solution rather than an actual posed question, with final answer missing variable names.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "numina:7862": {
+    "record_hash": "3b57b2fa485168b87acdc8b777d23518a0f804acc1725ace55a62024288698d5",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "x^3>=10^8 andx^4<10^11 imply10^32<=x^12<10^33, hence33digits.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "numina:4350": {
+    "record_hash": "dfb8787794507fa672ce9d3a879dce255e4cb1b01f51f7fb23903e87215f397d",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "Exact decimal subtraction387.85-136.01-112.46=139.38; unpurchased CDs correctly excluded.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "numina:2162": {
+    "record_hash": "69f99837cbf2a0e676f10e29aa512138626490b97801444dcaca32f0d7645f5b",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "Positive x/y36 andxy1 givey^2=1/36 so y1/6.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "numina:1423": {
+    "record_hash": "3dc112dd9846102e2631c774048fc7edf18c21c68e49cdc89348ea74a549789b",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "(15+16+19)x+11=161 implies50x150, x3.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "numina:11476": {
+    "record_hash": "00d8779b352d60c2890e0078590ba527444669769fd93a140101444eb0c60c91",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "5*(17/20)=17/4=4.25 square meters.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "numina:11456": {
+    "record_hash": "7fd7c73447a5debf24be8ef5f8c6d20e39938fe66238fab31cf54fa9ac7b8972",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "Complete square(x-.5)^2+11/4; range at least11/4, optionC.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "numina:9558": {
+    "record_hash": "c4b1e4b888c9d51997705833d0b208e9dddd21f9786880a969c6d6df21b343b0",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": false,
+    "evidence": "MISSING EXPLANATION: only source answer x729,y20736 is supplied, no derivation for the unusual log/GCD premise.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "numina:150": {
+    "record_hash": "66d4ad2d394a853d0fca6c4064c74e5a092cab986bd9318c0bcf97137842ff4c",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": false,
+    "evidence": "MISSING EXPLANATION: only answer count5 and minimum56, no counting proof.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "numina:99": {
+    "record_hash": "9a475ef9b5175cb7a6466b2b0cb97644d3fa600578f6a67fdae73cd08e30658f",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "x=(27-7)/5=4;7*(x+5)=63.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "numina:12353": {
+    "record_hash": "c3991ad20efcb099a534aec363bab7384fa67cded7205289d636d5685072dde5",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": false,
+    "evidence": "AMBIGUOUS TIME ORIGIN: solution treats3.6hours as since raft departure, whereas question can mean since boat departure or turning. Current speed4 relies on unstated timing.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "numina:7231": {
+    "record_hash": "60be59623cc6f1fd26a7fddf3b1e368c503f2b164ce00c52a7096cd403303adc",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": false,
+    "evidence": "CORRUPT EXPLANATION: essential comparison symbols/inequalities have disappeared, although optionC itself is true. Do not use malformed reasoning as a target.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "numina:13430": {
+    "record_hash": "af82d5b2d2a83ce8da1c831f6b7927c281b516fe684b05c02a4a746e182fc83e",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "14total-8peanut=6 oatmeal.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "numina:12527": {
+    "record_hash": "826cf7875e04078ca87456a0c95df0da8e77a82e4764fd053bce12b0c47a36c4",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "Squaring yields(sin(alpha)-2cos(alpha))^2=0; nonzero cosine follows from original extremal condition; tan2, optionB.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "numina:12043": {
+    "record_hash": "30e93ef8ed9a347491968738cdb906b621fb0a9a5db62003c956934a76984318",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "p=-1 givesGP1,-2,4; p15/8 gives12.5,3.75,1.125; piecewise equation excludes other solutions.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "numina:5444": {
+    "record_hash": "ee97065ea485e5e3bdc13e50d89e18a2eed99794d238af56b50484427da46336",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": false,
+    "evidence": "RUBRIC CONTAMINATION: mathematical proof252 is sound, but appended grading-rubric sentences are not an educational answer. Preserve raw, omit this adaptation target.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "numina:4577": {
+    "record_hash": "85411bdf496bba027c1d96e6cb12de0e1fc009bd1bfc4b7155afb5c6e5ba9a9d",
+    "reviewer": "AI-assisted full-record review and independent arithmetic/algebra checks",
+    "accepted": true,
+    "evidence": "6c=2*3+48=54 so c9.",
+    "method": "Inspected complete displayed question, explanation and final target; no source-wide correctness guarantee."
+  },
+  "arc:1047": {
+    "record_hash": "0a38ed0c409021fbd6fedb15d982465a940beb895766c549db7b70cbde323eb7",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Turbine collisions can harm flying animals; other options are stated benefits.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "arc:749": {
+    "record_hash": "f5161029d8e224a4fbe09aa4a0688567de8df58ae55a00504652eee144147486",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": false,
+    "evidence": "AMBIGUOUS BEST ANSWER: a station model is specifically designed to encode listed meteorological variables for quick reference; a table is also usable. Exclude this uncertain source key rather than treating it as unquestionably correct.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "arc:841": {
+    "record_hash": "207bad43565f4b60ebbc064356c4e4c1bd96a5bec9afe02f2627c293695d753a",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Freezing temperatures, high winds and heavy precipitation describe a blizzard.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "arc:1105": {
+    "record_hash": "154101697de251c7ec87e4151d3f7fcb7dfedb5d228e2464a29a0f2e3c612b9b",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "A contemporary verifiable photograph is strongest offered evidence of a living bird; fossils/habitat are not evidence of current survival.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "arc:1084": {
+    "record_hash": "32b5a6461ddc075f8057cdc88a45aff168e9585435c621500f7b554593146f74",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Equal opposing forces keep the flag stationary in the middle.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "arc:945": {
+    "record_hash": "98d655e4edf523edcdde3757b1c6974e5b2727c281fdd3bcac4b662f9a80aa5e",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Tactile/sensory whiskers can locate prey without light; bright body color does not solve darkness.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "arc:78": {
+    "record_hash": "a82436b69b4aa7ff916db5b6bdd6e0fb7daad69689e39e27799589ee2808454d",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Smallest offered pH3 has greatest hydrogen-ion activity, strongest acidity among options.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "arc:932": {
+    "record_hash": "5816a31ab23afa1423abd8bc0c41fef1355fe86527aea08a5641e16700dfdf2a",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Parent-offspring DNA inheritance accounts for inherited resemblance.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "arc:869": {
+    "record_hash": "b8ff52ffa1e1c62856bda0c25c2450a32f6085e9d44d1e29202f179e8e1ed53e",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Green tarnishing in air is evidence of new chemical substances; hammering/melting/grinding are physical changes.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "arc:498": {
+    "record_hash": "27f55d44f78a6090a4596ab9bf752ae5beae503d10a0bb1e02b7c632049ff634",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Oxygen is the offered common major element of ocean-water compounds (hydrogen is not an offered choice; oxygen is dominant by mass).",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "arc:806": {
+    "record_hash": "b426d182129375004d51787d77f8b25c8b1e537ac01beb420ebe0cd1373960c8",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Sunrise/sunset occur on the ordinary daily rotation cycle; options describe annual/monthly or constant geometry.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "arc:843": {
+    "record_hash": "3ad9f64a305b4d986447a519b26905f62a3d8f1b7192cb7e6e1ee7bfa981358c",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Revolution with axial tilt produces seasonal daylight/temperature variation; revolution is the best offered contribution, not a complete explanation without tilt.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "arc:746": {
+    "record_hash": "1464297ab539d9c53f32d8abbce93a564a22c45becaa4636bd1c822969b72f44",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Replicate the experiment before concluding; this does not endorse the musical-growth claim.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "arc:138": {
+    "record_hash": "c9111666fac600aa4c2621e4f367fd3b749a455ea656a42ee1fbe3f12f32697b",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Weathered mineral rock, organic humus and water are appropriate soil constituents.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "arc:853": {
+    "record_hash": "244f8cdebf92951304ecebf6f2d9f92ff946533fc50f7e9e4fa7464439a42abe",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Genomic knowledge can support mechanisms and disease treatment; no claim that all gene functions are known.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "arc:1072": {
+    "record_hash": "fafa40bebd8802a4a6c4d90ef5984c92526ea0ebbdc9c200d81a9a718d85caf7",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Holding intrinsic luminosity fixed, nearer stars have greater apparent brightness, not changed physical size.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "arc:931": {
+    "record_hash": "2140fa68be7b235428c5c7e1cbd6f1f1acc04cc73f7efb384146afa03dab6fd5",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Protein-rich hamburger is predominantly broken into amino acids.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "arc:995": {
+    "record_hash": "913a4a7b082ed1d806fc0f5c0e1ef744727c4079548c27071d65e2de1702a2a2",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Flammability describes chemical reactivity; density/boiling point/shape are physical.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "arc:221": {
+    "record_hash": "ad1b526e514f8fa699ec03d30fc365812405280a6b246d719252e36218dac2de",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Relevant evidence is prerequisite to a supported conclusion.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "arc:901": {
+    "record_hash": "0249029223a4e1cf4eacad445a72417ccf23a8ac598ea911ec1d13a70b383248",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Insufficient atmospheric moisture is a proximate explanation for low rainfall; limited options do not establish a full climatological causal account.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "arc:605": {
+    "record_hash": "399eab38ef0cdfd256114d35a281310ce911465e472d16709db9684f1e34048d",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "10000ha divided by5 gives20km^2 per section, so km^2 is a sensible display unit.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "arc:582": {
+    "record_hash": "a08247e2c9008f2f63954b56f4eccd60d7e0785e46a7c66e23e02c7c440479d6",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "At the school-level contrast, food preference is the learned trait versus inherited influences on height, weight and coat color. Not a claim of zero genetic influence on dietary preference.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "arc:436": {
+    "record_hash": "89292c2b285860ee69c2552c18c8e9175de9478d8bf0c81d5231204f65d7f225",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Insulation addresses the cold-climate constraint.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "arc:912": {
+    "record_hash": "93db9a68943c0eaefceb68a0f2a956e90c92d94977fa345c4ed925cca8b006de",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Reflective outer surfaces reduce absorption of intense sunlight.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "arc:29": {
+    "record_hash": "80399b5e04cc4450c4f59ad696cc76d2c0de1c04956f2214ad93c1ceadf416a2",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Differential gene expression, rather than ordinarily different gene complements, causes differentiation.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "arc:693": {
+    "record_hash": "f12dd6a46c9110901af454d7119d0ba7617f62f39c662e3e1a671a70004968fc",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Time is independent x, temperature dependent y; a line graph captures change over time.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "arc:159": {
+    "record_hash": "7deed4faaec05aefa04a9d343ed8e89ceb6582f1f7fd7c6e2210ec68fd4d7bfb",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Under the stated asexual reproductive route, descendants inherit the mutation; no claim excluding horizontal gene transfer by other routes.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "arc:655": {
+    "record_hash": "0f7e2aaef38b3b7cb03dab6e08c40fb210dab91d18f8d5efe73fa10d91f49960",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Cooking competence is learned rather than the named physical inherited traits.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "arc:625": {
+    "record_hash": "dbe2eec26a26e2f16db771eea72aa932264d42c881a8c9770701e2d0c820b2d1",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "A flowering structure can develop into fruit after fertilization.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "arc:964": {
+    "record_hash": "8b63614547c57d8ebca46516182d12538b46eb8112959ffab2e292a9dad6af16",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Coal use can damage ecosystems; the alternatives are not the relevant primary problem.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "mbpp:79": {
+    "record_hash": "0908a50f441e537adb1d2c7e29e43f3aba7240e6cf8b7991a2a1be0e8761c913",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Published tests passed; additionally the formula matched an independently enumerated first1000 positive polite numbers. This is bounded evidence, not a proof for arbitrary huge integers.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "mbpp:61": {
+    "record_hash": "4a871dc8bf49f45cfdc092eb93fffba436a1d6d828b008e6d54ab3226b4ed021",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Area pi*r^2*a/360; returnsNone above360 as requested. Domain is an ordinary valid radius and nonnegative angle.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "mbpp:103": {
+    "record_hash": "90afde85d76fbf16843b7fad12518fc0af4802f594ca41f007134ec4d344cc7e",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "len(input_list) counts the supplied outer lists.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "mbpp:96": {
+    "record_hash": "036d79bbe3ac5659c239828cbf524124a82dc909d736eb9ee2c7ac664245351b",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Finds first even and odd with generators and multiplies them; task presupposes both exist. Missing-category behavior is a limitation, not tested universal robustness.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "mbpp:46": {
+    "record_hash": "a08d8ebfa72df63a3a8a32325a0a2063ab2be1d634d04ec0418b87cc7bbcd1da",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Uses slant length sqrt(r^2+h^2) and lateral area pi*r*l.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "mbpp:37": {
+    "record_hash": "f584514e2b20e909a2ada3a420d2ced79e6a4faf8eade10222aff6e0bb78fc09",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Converts tuple to list, appends the dictionary as one element, converts back to tuple.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "mbpp:5": {
+    "record_hash": "24441d069c86a36b1d77ed4e0871ec55ecb74836b94ec42c2347235183168fbb",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": false,
+    "evidence": "WRONG CONTRACT confirmed in WASI: for abc123 and regex \\d+, returns the pattern rather than matching substring123. Supplied literal-pattern tests miss this defect.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "mbpp:18": {
+    "record_hash": "88f16f780164b519279aab458917ba5684c9e4787b0169cb7a88d3bd83b74a8e",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Maps x**n over every list element.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "mbpp:92": {
+    "record_hash": "15199b71598a6efb6e2bbde2975855dc450ac199cfd51bdcd3945b395189ec67",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "itertools.combinations visits every unordered pair once and sums coordinate components.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "mbpp:112": {
+    "record_hash": "4c8c89134e9145ebe7ccd6c8b7e0bea638bd5110b2e6a3848339a063beca19d6",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "For a rotated sorted array, first descent index gives rotation count; unrotated input returns0.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "mbpp:82": {
+    "record_hash": "f0ab9c45fa659b6d1e8d59535200dcb89f59c421bd7e7e755227026b9ae41471",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Implements symmetric set difference, not multiplicity-aware subtraction. Newly appended published examples explicitly clarify the source-intended behavior; do not generalize to other difference contracts.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "mbpp:54": {
+    "record_hash": "a21f47381c9a76c8879527f0e263b25355e8fe4c1da65682d339b59d7a4142fa",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Index calculation passed supplied tests and independent exact-integer triangular thresholds for1through12digits; no arbitrary-precision guarantee from its floating sqrt.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "mbpp:16": {
+    "record_hash": "da14e02c7efaf0ab683062c4d29a9a31c6ce66949bb9aa41f81845a481754f2b",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": false,
+    "evidence": "WRONG CONTRACT confirmed in WASI: for[2,6,3] DP returns3, though2and3 are not divisible and largest pairwise-divisible subset has size2. Sorted-source tests missed the unsorted counterexample.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "mbpp:100": {
+    "record_hash": "5018fe66a377d9b0e3f8432fbe9f2d30e7b1dc229f9c37850b467cfa927e0047",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Creates tuple of input-list elements followed by the whole supplied string as one element.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "mbpp:90": {
+    "record_hash": "ccf901802a399fd766cd773538b7aac8fe161c493488c327b50aa63c48860e72",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "groupby packs only consecutive equal runs into sublists, not all equal values globally.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "mbpp:42": {
+    "record_hash": "457b78856f956a126d0e0b6e0a1e3b1307cb99ce4d2c2ca6e8b9563182433ddb",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Non-greedy regex captures paired double-quote interiors; no assertion that escaped/nested quotes form a general parser.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "mbpp:91": {
+    "record_hash": "4e0e78fefb739fb82dbc263341bd6d9ce33ff264f4eee40a6f15a7c04a054782",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Uses tuple keys and counts repeated sublists; correct for hashable sublist elements as in source domain.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "mbpp:107": {
+    "record_hash": "e60c53a65d85e34848eb2c86e0e351bc272c8d0c2152c706d838cfed11f9c077",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Sum of first k odd numbers is k^2; difference of inclusive prefixes gives requested positive-natural interval sum.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "mbpp:78": {
+    "record_hash": "23f8f347eee6cd1330608273e4e6f6394b1223fbdbb713eda161b0ed236917d7",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Counts ASCII digits0through9; tests and scope are ordinary ASCII examples, not all Unicode numeric categories.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "mbpp:48": {
+    "record_hash": "60c553a684591ab53a64202ad8025c552c5a0a723681b2192d3416b7c1bf56cd",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Binary search keeps the leftmost equal index on a sorted array; source function returns-1 if absent.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "mbpp:36": {
+    "record_hash": "9ca7c3d3e6e4272eef568153e29562fce4b085d490d1e266738bf8ec09e19669",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Slices reverse first k elements under the positive1-based position contract shown by examples.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "mbpp:24": {
+    "record_hash": "2ae079c80fa0a39d698ed0bcb65b78a853bd3bd6d51f08fb64d62a03c7f5410e",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Filters numbers satisfying n%2==0.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "mbpp:15": {
+    "record_hash": "3037d5e1340672fa5203d1979ea1d5ba22159b0582da15775d1c9fec6f4ee42d",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Partitions characters stably into non-digits then digits; preserves order within both groups.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "mbpp:81": {
+    "record_hash": "448e7a5ac95ed5f56b04a35b31503ad76618d888de7dd9cf39e065b7ed67e666",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Enumerates each unordered index pair i<j once and counts target-sum pairs including multiplicity.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "mbpp:95": {
+    "record_hash": "ad8e9dc285f9fe23bdf3f27605da6215bdb37fabb51968bf25ceec6fa3e1b166",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Standard RGB normalization and max/min HSV branches; hue degrees and saturation/value percent match source examples.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "mbpp:40": {
+    "record_hash": "5e3cab7522e3116fe1722db78ff939766796465d989055886ad12f7c2eae69be",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "For same-length lists, mapped equality values sum to equal-position count.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "mbpp:25": {
+    "record_hash": "0bfbd6e35d0c94ee6005e8ee83e197039c881a9a7e83dee574415b2375acdb21",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Generates the inclusive Cartesian neighborhood, including center, as specified by the published examples appended to the prompt. Not strict graph adjacency without the center; note this source-contract qualification.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "mbpp:105": {
+    "record_hash": "3f2812cf61a0e8ccae3d73c24a80b2efc0f5cce84920c4938ffef5940a896359",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "re.search finds an occurrence of a followed by any characters ending in b; prompt says has an a, not explicitly starts with a. Match-object/None result matches source interface.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "mbpp:34": {
+    "record_hash": "ab97b15b6704e2f8161d4624de8cee70aac43e2d469e7b8494fb4d0448ed1a92",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Nonagonal number n*(7n-5)/2; positive integer n in tested domain.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "mbpp:0": {
+    "record_hash": "7baa71ab9075062dc26e49c55d2f2ef97bd027a9870e95f52c642f85edc09b85",
+    "reviewer": "AI-assisted full source-target inspection plus actual WASI supplied-test evidence for programming",
+    "accepted": true,
+    "evidence": "Scanning original order and detecting a previous occurrence returns the earliest character to repeat.",
+    "method": "Science factual/contextual review. Programming code read and supplied tests actually passed under verified isolation; independent counterexamples additionally checked where specified. No claim of exhaustive program correctness."
+  },
+  "gsm8k:4454": {
+    "record_hash": "afbf56ce359186fa8bf457f5eea4d1756f8eb8d2b96defcb7dde63713dc769ad",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "accepted": true,
+    "evidence": "2*30*12+20*12=960 square feet; wall areas and sum correct.",
+    "method": "Actual source instructions, explanations and targets inspected; no source-wide correctness certification."
+  },
+  "gsm8k:1167": {
+    "record_hash": "4f8c36b0f31860aebdee1bc12b36120e600d2c411dfc1227f82dc372d876acd1",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "accepted": true,
+    "evidence": "Unit price6/2=3 per kg;5kg costs15.",
+    "method": "Actual source instructions, explanations and targets inspected; no source-wide correctness certification."
+  },
+  "gsm8k:4027": {
+    "record_hash": "fe0e20c784a01f48f72334a1ae94e051e0dc151dfaa5d527b0722670a21f5cce",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "accepted": false,
+    "evidence": "BAD EXPLANATION: correctly identifies five cheesecakes but then calls2*5 boxes the quantity to make four cheesecakes. Final4 crackers is correct, but intermediate task count is contradictory.",
+    "method": "Actual source instructions, explanations and targets inspected; no source-wide correctness certification."
+  },
+  "gsm8k:2150": {
+    "record_hash": "27c68c86b5f73968d86f4e7d083ec58105335c56566bfbc2953c4f36db249146",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "accepted": true,
+    "evidence": "Under the aggregate quantities stated for each group, weekly use(2+4)*7=42; two24-egg trays48 leave6. This is a collective reading, not two eggs per person.",
+    "method": "Actual source instructions, explanations and targets inspected; no source-wide correctness certification."
+  },
+  "openmath:9623": {
+    "record_hash": "3a8a221b9c908ea42ffa14d6ed2f0053af219336c838d06de3baedf15a198306",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "accepted": true,
+    "evidence": "(45-36)/45*100=20 percent reduction; reference target is percentage number20.",
+    "method": "Actual source instructions, explanations and targets inspected; no source-wide correctness certification."
+  },
+  "openmath:8683": {
+    "record_hash": "4451a3f92c2408f699c89391888edfccfb5ac5e1a95962130bda4aa16f659ebc",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "accepted": false,
+    "evidence": "SOURCE ARTIFACT: mathematically30, but prompt contains unrelated generated-response closing sentence. Exclude contaminated target instead of silently editing it.",
+    "method": "Actual source instructions, explanations and targets inspected; no source-wide correctness certification."
+  },
+  "openmath:6855": {
+    "record_hash": "af302c3824c1a37ff5b62e69e08f56c96540ff86e25a3ccb8c4f021f4ba0b884",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "accepted": true,
+    "evidence": "120-x+25-20=80 givesx45.",
+    "method": "Actual source instructions, explanations and targets inspected; no source-wide correctness certification."
+  },
+  "openmath:12644": {
+    "record_hash": "5975b459fe83edb7f036044734f2b018dde96594d96213cf7675b860ed886b16",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "accepted": true,
+    "evidence": "5*4+2*6=32 accessories.",
+    "method": "Actual source instructions, explanations and targets inspected; no source-wide correctness certification."
+  },
+  "openmath:13988": {
+    "record_hash": "41a54a3ea3d8b35afd451f188afa99edebe07ffe00e25e7e7ce05c3ffe8c09c2",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "accepted": true,
+    "evidence": "(2/5)/3=2/15; reciprocal division explained correctly.",
+    "method": "Actual source instructions, explanations and targets inspected; no source-wide correctness certification."
+  },
+  "openmath:14953": {
+    "record_hash": "fb8d747379c32076b5caa53e0cb8e9c80c07386960fd09dfb38157eace60c6e2",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "accepted": true,
+    "evidence": "Eleven consecutive integers80..90 have mean85; sum935, matching triangular-sum calculation.",
+    "method": "Actual source instructions, explanations and targets inspected; no source-wide correctness certification."
+  },
+  "openmath:7696": {
+    "record_hash": "54deee8bfea6c7fc644175dfa0bfdaa77b4c0bebe6e59d62402dea147ee82b8f",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "accepted": true,
+    "evidence": "8+2.50+.85=11.35 dollars.",
+    "method": "Actual source instructions, explanations and targets inspected; no source-wide correctness certification."
+  },
+  "openmath:9886": {
+    "record_hash": "c6290a7c419515badb34487bf1785703f958b99428a504c3f4bc9d2ca2d90b3c",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "accepted": false,
+    "evidence": "AMBIGUOUS DOUBLE COUNTING: states six throws, then doubles the corresponding distance by adding unstated return throws. Wording of each throw returning to original position does not define twelve15m legs unambiguously.",
+    "method": "Actual source instructions, explanations and targets inspected; no source-wide correctness certification."
+  },
+  "openmath:7507": {
+    "record_hash": "7b31f105da30f2e74e52730098335dd6d83b6f0a9303a1879d1a583937e44022",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "accepted": true,
+    "evidence": "3x-8=22 sox10.",
+    "method": "Actual source instructions, explanations and targets inspected; no source-wide correctness certification."
+  },
+  "openmath:4646": {
+    "record_hash": "c5416ed556543214139540e79a9b4becf2e47296874f091152581f68ce9429bd",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "accepted": true,
+    "evidence": "Total210 less library round trip150 leaves60m to park.",
+    "method": "Actual source instructions, explanations and targets inspected; no source-wide correctness certification."
+  },
+  "openmath:10854": {
+    "record_hash": "e119a036079af89eae2161c464b0cfd034bd77709e64ad161c3a86091b6fab63",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "accepted": true,
+    "evidence": "TARTAR has2eachofT,A,R;6!/(2!^3)=90.",
+    "method": "Actual source instructions, explanations and targets inspected; no source-wide correctness certification."
+  },
+  "openmath:7466": {
+    "record_hash": "a3d6c1140d95a9e1ae74fd08a50d1bce963b04ce10a17403db81ec149c2a0951",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "accepted": true,
+    "evidence": "Storage120is80%oforder; total150.",
+    "method": "Actual source instructions, explanations and targets inspected; no source-wide correctness certification."
+  },
+  "openmath:3039": {
+    "record_hash": "cbd2fc7326a4ef7a901fd7a153e60f762408788995a0427ddf206d048ddab956",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "accepted": true,
+    "evidence": "Constant work15*4=60man-days;25men require2.4days.",
+    "method": "Actual source instructions, explanations and targets inspected; no source-wide correctness certification."
+  },
+  "openmath:12933": {
+    "record_hash": "027b5dfaa229c52a3109a6f1f6e693a12f1b97f3a3133683f528cf9de3c037b4",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "accepted": true,
+    "evidence": "Emily pays2+2*1.50=5; both muffins together4, pastry1. Wording says two muffins for4, not4each.",
+    "method": "Actual source instructions, explanations and targets inspected; no source-wide correctness certification."
+  },
+  "openmath:14681": {
+    "record_hash": "848247b920815ca2308e33f70702a27871b148da7cbfeda303472d1b12445add",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "accepted": true,
+    "evidence": "36*2+30*1.5=117 dollars.",
+    "method": "Actual source instructions, explanations and targets inspected; no source-wide correctness certification."
+  },
+  "openmath:2437": {
+    "record_hash": "d92f32425b7046feaeeb0be3e43a1f3a001a366c5836f43ac801ed4a5458cd9f",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "accepted": true,
+    "evidence": "120*(2/3)*600*12=576000 annual dollars.",
+    "method": "Actual source instructions, explanations and targets inspected; no source-wide correctness certification."
+  },
+  "openmath:5397": {
+    "record_hash": "302aec81c9be424e3ca9a879d26e4978997e5607997823cdca92d333c134006e",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "accepted": true,
+    "evidence": "Given uniform spinner probability2/5 and physical radius5cm, winning area(2/5)*25pi=10pi. Asymptote drawing coordinates are drawing scale, not physical radius units.",
+    "method": "Actual source instructions, explanations and targets inspected; no source-wide correctness certification."
+  },
+  "numina:6006": {
+    "record_hash": "8a47faae07fdcdf2a2ddbd059a511aa93d6d1e508af6f6bfca5b79777626c7bf",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "accepted": true,
+    "evidence": "1260/(7*30)=6 ferns.",
+    "method": "Actual source instructions, explanations and targets inspected; no source-wide correctness certification."
+  },
+  "numina:4601": {
+    "record_hash": "67d916bd495a2f5586dbf0615aa2830171b17b231b276e8925d9ed66e3096165",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "accepted": true,
+    "evidence": "12/60=1/5 hour; nested math delimiters in source final target are cosmetic, not Helpy structural tags.",
+    "method": "Actual source instructions, explanations and targets inspected; no source-wide correctness certification."
+  },
+  "numina:8371": {
+    "record_hash": "deba5c3bc950221950285fe3c073b49d81d13d6f0899fff0c552996455a0b261",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "accepted": true,
+    "evidence": "(.5-.25)*8=2.",
+    "method": "Actual source instructions, explanations and targets inspected; no source-wide correctness certification."
+  },
+  "numina:14932": {
+    "record_hash": "abe71845837366ff2a89aad22840730ac5fdd96598001263d2088a4e9e9d8597",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "accepted": true,
+    "evidence": "Largest inscribed cone has one-third the cylinder volume. Removed25.12is two-thirds, so cone12.56 and cylinder37.68; calculations consistent.",
+    "method": "Actual source instructions, explanations and targets inspected; no source-wide correctness certification."
+  },
+  "numina:6905": {
+    "record_hash": "d4429afbc5a94d8f7b8724f4afd7647dc150500c550968b7ed22306f90f822e8",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "accepted": true,
+    "evidence": "(1565-5)/65=24 divisor; remainder5<24 satisfies division constraints.",
+    "method": "Actual source instructions, explanations and targets inspected; no source-wide correctness certification."
+  },
+  "numina:9750": {
+    "record_hash": "15ca53432c0e8c837804383c8bf91e3ba1991b944819c8dd51dcf26cb4a4e1d5",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "accepted": false,
+    "evidence": "INCOMPLETE FINAL ANSWER: both subtasks solved3350and2175, but extracted final response includes only2175.",
+    "method": "Actual source instructions, explanations and targets inspected; no source-wide correctness certification."
+  },
+  "numina:1030": {
+    "record_hash": "cd0bbc6eb6e939b70b1d18a3f9ef8bd21293cbed5bd91177ab91837d2295f86a",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "accepted": true,
+    "evidence": "9perday*7days=63 hamburgers.",
+    "method": "Actual source instructions, explanations and targets inspected; no source-wide correctness certification."
+  },
+  "numina:7980": {
+    "record_hash": "cc3d0d1c60dd7d22d299653e4ef1248a49c2353bd9b7153765bb5d7d85495111",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "accepted": true,
+    "evidence": "3+6given+9left=18 kittens.",
+    "method": "Actual source instructions, explanations and targets inspected; no source-wide correctness certification."
+  },
+  "numina:12455": {
+    "record_hash": "df6c81bb786a6d4b7af5cfeed48eef1c44b73c6904d87de5c727e54b2accce66",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "accepted": false,
+    "evidence": "UNIT ERROR: nine pairs of socks contain18 individual pieces, while each pair of pants is one garment. Total6+28+10+18=62pieces needs13loads, not11. Source treats sock pairs as individual pieces.",
+    "method": "Actual source instructions, explanations and targets inspected; no source-wide correctness certification."
+  },
+  "numina:11559": {
+    "record_hash": "73ee3411b50d9347efef69f8082316e453020519aaa021fe379c158041ab4c4b",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "accepted": false,
+    "evidence": "WRONG COMPLEX ARITHMETIC: (2+i)^2=3+4i; conjugate3-4i. Source flips the sign prematurely and returns3+4i.",
+    "method": "Actual source instructions, explanations and targets inspected; no source-wide correctness certification."
+  },
+  "numina:13833": {
+    "record_hash": "44bd26edad23d8e41321f5247885586b261d3fa9bcb77c7916347de61b64ed8c",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "accepted": true,
+    "evidence": "9-7=2dimes.",
+    "method": "Actual source instructions, explanations and targets inspected; no source-wide correctness certification."
+  },
+  "numina:9343": {
+    "record_hash": "389c7f66401f9007fdeab6553bd5bf3ed76aefa924665d5384f588f60087e24c",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "accepted": true,
+    "evidence": "Oddness and f(x)=f(2-x) give antiperiod2, period4; f31=f(-1)=-f1=-1.",
+    "method": "Actual source instructions, explanations and targets inspected; no source-wide correctness certification."
+  },
+  "numina:6129": {
+    "record_hash": "fb99e927872221c23c0343221b95cc3c593404d2068d5f41118818a7cb0a638e",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "accepted": true,
+    "evidence": "87-13=74cards.",
+    "method": "Actual source instructions, explanations and targets inspected; no source-wide correctness certification."
+  },
+  "arc:491": {
+    "record_hash": "5bfd781c66aa9331893d6402897b800a7a996f176c1310d908303ae78a3036ed",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "accepted": true,
+    "evidence": "Cardiovascular circulation transports gases and muscular breathing drives ventilation; D is the intended functional pairing. Native answer-only replay, no invented explanation.",
+    "method": "Actual source instructions, explanations and targets inspected; no source-wide correctness certification."
+  },
+  "mbpp:7": {
+    "record_hash": "32cf974f870d83cdfb5417409f7445e50f3a3b67b2e4da5ed96a6523472a51a7",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "accepted": true,
+    "evidence": "Slices omit indexk-1; examples explicitly establish1-based positivek and outputcontract. Supplied tests passed in WASI.",
+    "method": "Actual source instructions, explanations and targets inspected; no source-wide correctness certification."
+  },
+  "mbpp:114": {
+    "record_hash": "7592c1b73053726f8b5b2f6bca1bbe97d9d1915e335efdbfa9754f46e98a7f99",
+    "reviewer": "AI-assisted complete target review with independent arithmetic/contract reasoning",
+    "accepted": true,
+    "evidence": "Integer product is even iff at least one factor is even; bit parity check implements this and returnsFalse for empty-product identity1. Supplied tests passed in WASI.",
+    "method": "Actual source instructions, explanations and targets inspected; no source-wide correctness certification."
+  },
+  "gsm8k:162": {
+    "record_hash": "b54e60b46fd606b9b02bd83eb50409f8cb3864bcee854224bbfe1a28a6b695c9",
+    "reviewer": "AI-assisted full-record review and independently recomputed arithmetic/algebra",
+    "accepted": true,
+    "evidence": "80*12+(346-80)/2*(7+3)=2290; amounts and intermediate counts correct."
+  },
+  "openmath:1932": {
+    "record_hash": "00845dce28a4d9d6572f2f2132b71564b14bb77cd943f81f2d6526a98f8520b7",
+    "reviewer": "AI-assisted full-record review and independently recomputed arithmetic/algebra",
+    "accepted": true,
+    "evidence": "All stated fixed costs2400+3000=5400;5400/120=45gadgets under no additional variable costs."
+  },
+  "openmath:3547": {
+    "record_hash": "6745364100e3facf2f5733473b02ac4caccdbcf2d6709e3cd4b47099ddf3f46b",
+    "reviewer": "AI-assisted full-record review and independently recomputed arithmetic/algebra",
+    "accepted": true,
+    "evidence": "80-18-42=20 dollars."
+  },
+  "numina:4351": {
+    "record_hash": "d5198fad1d2dc63db23af82b887df5f11fcac2f295cd0759e3d81f2154d56ccd",
+    "reviewer": "AI-assisted full-record review and independently recomputed arithmetic/algebra",
+    "accepted": true,
+    "evidence": "0.7-0.4=0.3miles."
+  },
+  "numina:576": {
+    "record_hash": "eddc0a24127447198bb29769dae96798946b0f29e9aa57504ae3fb6d37b4c02a",
+    "reviewer": "AI-assisted full-record review and independently recomputed arithmetic/algebra",
+    "accepted": true,
+    "evidence": "Setb_n=a_n+2^n; b_(n+1)=3b_n andb_1=3, hencea_n=3^n-2^n; initial and recurrence both verify."
+  },
+  "numina:593": {
+    "record_hash": "4f93338a64bb086fdf9c4424603e6b6e633ff6fbe4abe23cf706daadf7117258",
+    "reviewer": "AI-assisted full-record review and independently recomputed arithmetic/algebra",
+    "accepted": true,
+    "evidence": "Distance between smallest10 and next11 is1; comparison correctly identifies both values."
+  }
+}

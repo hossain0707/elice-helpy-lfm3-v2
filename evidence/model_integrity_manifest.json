@@ -1,0 +1,34 @@
+{
+  "base_model": "LiquidAI/LFM3-1.7B",
+  "base_revision": "f382538cba9c99c6706a608e91c567c7b530b751",
+  "selected_epoch": 2,
+  "optimizer_updates": 1386,
+  "original_checkpoint_manifest_sha256": "9c8e70751e26cbc4b8b7aefed2f9879f035afce331ef9850a27c9b51c3799136",
+  "original_checkpoint_files": {
+    "README.md": "728b06e7ea72d7cc3042b26237962edd82565a650ec3e9d9bdfacd037d712686",
+    "adapter_model.safetensors": "b4e50fbf236c366eeefa25fe40d055adf8fcb3b9257077fa281a792e1b09fdee",
+    "adapter_config.json": "9663c6531cacf6499eec9771470e9e3bf9d73954d7da8c816d9483f2ab16d44a",
+    "chat_template.jinja": "f45005c50cd2a97329722bf3a2dee9f16c04cdf825a589b280fb7e99e6827818",
+    "tokenizer_config.json": "c4c568af6fe07ad160383704e05fd5344a6cdf9eba5195969c92886b53886e89",
+    "tokenizer.json": "41927bd314d17d7d7fadb44e10cd0919f7b71528d7741596d8cbd15c6945ec44",
+    "recovery.pt": "4a8b9c656d7ce33602ed84fa3507def823dc43b0f8ab220d3e0af249c1b05a0f"
+  },
+  "published_files": {
+    "adapter_config.json": "de1893333cacf82ef353d1e98403f13a7a4158f48c7c30e52c2c7c501b47ad4a",
+    "adapter_model.safetensors": "b4e50fbf236c366eeefa25fe40d055adf8fcb3b9257077fa281a792e1b09fdee",
+    "chat_template.jinja": "f45005c50cd2a97329722bf3a2dee9f16c04cdf825a589b280fb7e99e6827818",
+    "tokenizer.json": "41927bd314d17d7d7fadb44e10cd0919f7b71528d7741596d8cbd15c6945ec44",
+    "tokenizer_config.json": "c4c568af6fe07ad160383704e05fd5344a6cdf9eba5195969c92886b53886e89"
+  },
+  "configuration_portability_change": {
+    "fields": [
+      "base_model_name_or_path",
+      "revision"
+    ],
+    "original_config_sha256": "9663c6531cacf6499eec9771470e9e3bf9d73954d7da8c816d9483f2ab16d44a",
+    "published_config_sha256": "de1893333cacf82ef353d1e98403f13a7a4158f48c7c30e52c2c7c501b47ad4a",
+    "reason": "Replace private cache path with public base ID and immutable revision; no weight, tokenizer or chat-template changes."
+  },
+  "native_tokenizer_and_template_unchanged": true,
+  "recovery_state_excluded": true
+}

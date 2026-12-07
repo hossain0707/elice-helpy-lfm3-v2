@@ -1,0 +1,8 @@
+{
+  "assistant_token_nll": 0.9987986381392865,
+  "perplexity": 2.715018149166109,
+  "supervised_tokens": 530287,
+  "examples": 2770,
+  "elapsed_s": 93.14164743898436,
+  "checkpoint": "step_00000693_c16b69958f01"
+}

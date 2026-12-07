@@ -1,0 +1,19 @@
+{
+  "repo": "hossain0909/Elice-Helpy-LFM3-1.7B-LoRA-V2",
+  "url": "https://huggingface.co/hossain0909/Elice-Helpy-LFM3-1.7B-LoRA-V2",
+  "artifact_revision": "cc8eb5ec63a118e1f51b41dea9853430fcd5383d",
+  "model_card_revision": "71c316dac62f3c058c311853d4cfb2958233dda9",
+  "remote_artifact_hash_checks": {
+    "adapter_config.json": true,
+    "adapter_model.safetensors": true,
+    "chat_template.jinja": true,
+    "tokenizer.json": true,
+    "tokenizer_config.json": true
+  },
+  "adapter_parameters": 292864,
+  "weights_unchanged": true,
+  "base_model_uploaded": false,
+  "recovery_uploaded": false,
+  "new_inference": false,
+  "training": false
+}

@@ -1,0 +1,6 @@
+numpy==1.26.4
+matplotlib==3.10.9
+rouge-score==0.1.2
+jsonschema==4.26.0
+nbformat==5.11.1
+ipython==9.8.0

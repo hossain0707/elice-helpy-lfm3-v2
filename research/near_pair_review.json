@@ -1,0 +1,9 @@
+{
+  "reviewer": "AI-assisted lexical-grouping review with full pair structural verification and direct inspection of the twelve lowest-similarity pairs",
+  "grouping_accepted": true,
+  "pairs_sha256": "7c25f157e2146931dede2ff83e74d801b6fc4563efc2613740070578c63e9b38",
+  "method_limitations_reviewed": true,
+  "structural_evidence": "reports/near_pair_structural_verification.json",
+  "semantic_review": "Borderline pairs include changed coefficients, inequality signs, polynomial degree and spherical-coordinate variable. Grouping these related families conservatively is acceptable for separation; they are not treated as identical or removed. All298 threshold/graph links were structurally checked.",
+  "limitations": "Not every pair received an independent semantic equivalence judgment. Conservative overgrouping can affect sample diversity; unobserved paraphrase leakage remains possible. Final grouped split and all listed pair assignments must be verified."
+}

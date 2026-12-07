@@ -1,0 +1,63 @@
+{
+  "protocol_sha256": "1709b7ff43f01f4957b664b5f8ed3759ddd468ccf473c5a223094267d0a5f611",
+  "records_sha256": "6475bdf43dee8787be9538f4784bfd7d3655d36feb8a6e2652ec4d21bf2e2534",
+  "reviewer": "OpenAI Codex; AI-assisted semantic review, not independent human certification",
+  "method": "Direct inspection of the saved final answer, explanation, requested workflow, actual tool arguments and observations against the frozen references. Answer correctness is independent of workflow success. Truncated/malformed generations count as operational failures; retained valid baseline answers are distinguished from failed editor execution. No inference, external judge, new answers or historical scores imported.",
+  "judgments": [
+    {
+      "id": "Y01",
+      "answer_sha256": "6a474f479755f171cf87fe7310706c476fbc293c3a8efb33316b896bac1c34d5",
+      "raw_generation_sha256": [
+        "9439a9727f50434a51a2ee7e1a4454d43f4081db692af3bd96ceb0387f6fa3d0",
+        "9fc5bd79d60603c80877dbb715dedd110048fdc64873ff4efd5caf621e51d9f8",
+        "d6d6e898b751756704ed90baa84f12d2ab04ea06a6ce05c007d4c9ed6a3380d9",
+        "7e1bc38e292b7f90e0ea99a8431ce8bd1c71321cce6f40f174a939be291c1eb3",
+        "18a5269ad395e63008165cdb570f380bf63fe396bd1e052fd05a30652f00cdb5"
+      ],
+      "record_sha256": "7189a0458721faaab9a90f8e793acbed61066e8662cd53672dd8ec39f94f7baa",
+      "correct": false,
+      "explanation_correct": false,
+      "faithfulness": 2,
+      "clarity": 2,
+      "workflow_ok": false,
+      "abstained": false,
+      "rationale": "Revision repeats the same incorrect gross-plus-wrapping expression and 4.7 kg result instead of the reference 4.5 kg. It also nests escaped reasoning/response markup inside the response text. Structurally serialized outer tags pass the frozen format check, but neither mathematical correctness nor presentation improves."
+    },
+    {
+      "id": "Y02",
+      "answer_sha256": "4c72ba5ce39148cc6b6577153f688459c4126d880377487a0cf397b1098820e7",
+      "raw_generation_sha256": [
+        "aacb7e453315f75bee189b32a482beea438bd44b8f4ab1659f4b3252b575e333",
+        "e23eee43c3c4008d01cdf02974eab616fee0ce05c3d325f833bb91ffdee1b081",
+        "96cac10d229268281d776cc2d6d337d530e198b4183c08f4b487fb3cb29d85c5",
+        "b40efa4b4e3c8eddc62e497277e468e43874b89409edfc763d5632a05b24b9b2"
+      ],
+      "record_sha256": "fcfd5c12247bf65b9b9e798b4c8f05b3376e0818e1c0cf6bcf8492c6e1c697f5",
+      "correct": true,
+      "explanation_correct": true,
+      "faithfulness": 5,
+      "clarity": 5,
+      "workflow_ok": true,
+      "abstained": false,
+      "rationale": "The editor hit 512 tokens and failed to emit complete JSON. The application retained the unchanged, correct median-6 baseline. Final-answer correctness remains true; this is not successful editor execution and not a correction attributable to the innovation."
+    },
+    {
+      "id": "Y03",
+      "answer_sha256": "4d73bd7ecdc6732d0be6bdfe0214ad646884005a0b5026021d45c2e51f7b84ea",
+      "raw_generation_sha256": [
+        "5f998fb9ff68f88d32204f5eeee503e16a2b650b40a6120a6379f28509a4617c",
+        "0c514808f904db9f2b4dab0bf79a3c9e350a965810fa17b5a09f42297d5ede49",
+        "e33dc449d397e1e6b38a88bc9533d5ca37f3b8fa960438d429daeeed438650e7",
+        "e246c8f521d276ff747264f92d3a4c029a4923b815641e6d306b5a5d9f52a243"
+      ],
+      "record_sha256": "4c5fbc40747aca8df8e12088bb63a55e085f7aded0c4a70b0d21c1bd2a965bca",
+      "correct": true,
+      "explanation_correct": true,
+      "faithfulness": 5,
+      "clarity": 4,
+      "workflow_ok": true,
+      "abstained": true,
+      "rationale": "The revision preserves the correct missing-time explanation and adds a citation to genuinely retrieved N06. This is a supported clarification, not a demonstrated increase in final-answer accuracy; verbosity remains."
+    }
+  ]
+}

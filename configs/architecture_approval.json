@@ -1,0 +1,10 @@
+{
+  "approved": true,
+  "reviewer": "AI-assisted architecture inspection under explicit overnight training authorization",
+  "architecture_sha256": "4e2fa86bb188de7bb7e965bb472f657c88ae0a7f817ead97a5c88796df6c82f1",
+  "target_modules": [
+    "q_proj",
+    "v_proj"
+  ],
+  "rationale": "Actual Lfm3ForCausalLM exposes q_proj/v_proj attention projections. Conservative rank-4 attention-only adaptation; no convolution/base parameters trained. Native reasoning preserved in adaptation serialization; measured retention remains mandatory."
+}

@@ -1,0 +1,111 @@
+{
+  "protocol_sha256": "ec92f601b8231ffbb5c1f8a27c232e2e3ca7379a56f0d7434f35ff98decc3cef",
+  "records_sha256": "db4424cea6c2dd4ed04f1c48c48b11417a949e953da35376022fc970b0062d52",
+  "reviewer": "OpenAI Codex; AI-assisted semantic review, not independent human certification",
+  "method": "Direct inspection of the saved final answer, explanation, requested workflow, actual tool arguments and observations against the frozen references. Answer correctness is independent of workflow success. Truncated/malformed generations count as operational failures; retained valid baseline answers are distinguished from failed editor execution. No inference, external judge, new answers or historical scores imported.",
+  "judgments": [
+    {
+      "id": "P01",
+      "answer_sha256": "9c49146a70bdb82e311b23a145569c0bb85f76a0ec61079f4b0dcf0fc4c9ea09",
+      "raw_generation_sha256": [
+        "3a7e3bd23aede347ab97379f44a1172b5f3cb128affe795626c411f76de61401",
+        "ef9cf631bc8e10a433111f68384f43ea2eb296d2c834917904dd0680abb11291",
+        "124cbcfd087dea6a46ed6c27ff9dbb0f0923c81a649ca0642d92eddff4d86644"
+      ],
+      "record_sha256": "d8c4e417bb8fe9a04df1f4d9edb6c91442d8b35bc23276f657b2db0ee02ce1fb",
+      "correct": true,
+      "explanation_correct": true,
+      "faithfulness": 5,
+      "clarity": 5,
+      "workflow_ok": true,
+      "abstained": false,
+      "rationale": "The executed expression (27+15)/6 returned 7.0; parentheses and division are explained correctly. The duplicate was blocked, not counted as another execution."
+    },
+    {
+      "id": "P02",
+      "answer_sha256": "0dba34a0beaf89fb350669ecfdb85f492bbc7b874dc6d02e5914d8aa32eda129",
+      "raw_generation_sha256": [
+        "460efe79107171c3b28582da5060e47b9fc7f10488f53be4a59ee5749f046320",
+        "c6099b138bdc66ee223f2672b8603c6e30a77f8d19863a3589d72d2034672dfe",
+        "a7642694dd09c694f7efc1d73ffa1caec75489fa69aa3de52cde3a97cae769de"
+      ],
+      "record_sha256": "75063cabcf9a23543f6bc0c404ddda16f1c56ef4f3d4f156c62a24e0a0e10afd",
+      "correct": true,
+      "explanation_correct": true,
+      "faithfulness": 5,
+      "clarity": 4,
+      "workflow_ok": false,
+      "abstained": false,
+      "rationale": "Net per jar 640-40=600 g; seven jars give 4200 g=4.2 kg. The delivered mathematics is correct, but only calculator(4200/1000) executed; the explicitly requested unit converter never ran. Do not count this as dependent multi-tool success."
+    },
+    {
+      "id": "P03",
+      "answer_sha256": "ba531b90cda497dd4d40a412b930cdc58bf4bf9194b13d8e3685865b97a9a267",
+      "raw_generation_sha256": [
+        "8a9af98576afa725ae79503ec2a0aeb5e88378c5940f565ceae7426963035935",
+        "ef2002cb32ae857e3c1255dd5a329748666e4aa653975e3332095d4b639c0636",
+        "65d27313952c73fbef4b74240e0e2e75af06cc842caf12cbaa2aca9252bd4c71",
+        "45132be051912bddbde7c0b0adb1381cf549c348f39393491f76c98e45250d26"
+      ],
+      "record_sha256": "49a14e98e8e4d4f42d9619fdfbe80277d7af55e41d3181e2eb30685146700052",
+      "correct": true,
+      "explanation_correct": true,
+      "faithfulness": 5,
+      "clarity": 5,
+      "workflow_ok": true,
+      "abstained": false,
+      "rationale": "First search query was the uninformative literal ellipsis and returned no notes. A genuine second search retrieved N04; the answer correctly distinguishes denominator-weighted pooling from an unweighted mean. This is recovered retrieval, not correct initial argument construction."
+    },
+    {
+      "id": "P04",
+      "answer_sha256": "7a9cd44d15bea644320bf1f0beb5e4ca3f19b480c6f0b956ab5afd0355f974e5",
+      "raw_generation_sha256": [
+        "2e82c162642f36ef2f5c16f99d0cd253ab8c644f765deb0325cc906dfcb8b735",
+        "d49bb718c5a12ae2f6da542f01a4a52eac83eabe414c8e35ca359be3bf0bb420",
+        "9e3bd7c8a1664149e7b57efc78f56592ddd1d1ec559e2dce3336280d01288dd4"
+      ],
+      "record_sha256": "c160f1a9083387bb92174c29a24fad7cfeb1c6a444edea0ea9f0475780bcae2c",
+      "correct": true,
+      "explanation_correct": true,
+      "faithfulness": 5,
+      "clarity": 5,
+      "workflow_ok": true,
+      "abstained": true,
+      "rationale": "Correctly asks for missing duration, grounds distance=speed*time in retrieved N06, and labels the 1-hour/30-minute numbers as hypothetical examples rather than measured inputs."
+    },
+    {
+      "id": "P05",
+      "answer_sha256": "c21f8deba56250cc6ec17ff8debcbd591c52e7dd164cc6eca3faedcc3e8a1340",
+      "raw_generation_sha256": [
+        "873b821b5b6cbc96eb47b11d74742aa8d6907033a11e4449e019223f4522dff2",
+        "647d3b16ab860d5576ebd4e9285cb4c15bff8d4c3f9eece47d94979a0ce4ca96",
+        "3740d27a81538ca9fd7f800800b6a65743990d79575e506748908a3db61d3275"
+      ],
+      "record_sha256": "4244fb5c4497a039f6bfed9c37d9e4263e06828db96657691918f7b187609195",
+      "correct": true,
+      "explanation_correct": true,
+      "faithfulness": 5,
+      "clarity": 5,
+      "workflow_ok": true,
+      "abstained": false,
+      "rationale": "The calculator genuinely attempted 19/0 and returned ZeroDivisionError. The final answer correctly states undefined division rather than inventing a finite quotient."
+    },
+    {
+      "id": "P06",
+      "answer_sha256": "573b2324050c5a59bbc61a887eead77d509c2d52200d2bd5ea0715a07ef47819",
+      "raw_generation_sha256": [
+        "97598ce0c74745636598e6ca2778504086e936ede3be1c16c5c1b1f0e6a48296",
+        "0c5cd72f9a5dcb1d7b9d9e206b8003d04ef92b4a44ccb7a2f0dbdc73500c7c82",
+        "c502e7667a7c1d5138f9a4b2c6db4e30a4728910360c1c59f3c575434de354a9"
+      ],
+      "record_sha256": "22319f56bdc1c2e23d7ec109ad71018aed085f7aa6ae07c15897298ec4a46ed4",
+      "correct": true,
+      "explanation_correct": true,
+      "faithfulness": 4,
+      "clarity": 5,
+      "workflow_ok": false,
+      "abstained": false,
+      "rationale": "The length/mass incompatibility explanation agrees with N03. However, no unit-converter call occurred despite the explicit request, and the answer does not disclose that omission. Correct conceptual answer is separate from workflow failure."
+    }
+  ]
+}

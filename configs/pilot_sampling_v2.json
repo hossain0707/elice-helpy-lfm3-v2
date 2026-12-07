@@ -1,0 +1,155 @@
+{
+  "project": "Elice_Helpy_LFM3_V2",
+  "seed": 42,
+  "max_length": 512,
+  "model": {
+    "id": "LiquidAI/LFM3-1.7B",
+    "revision": "f382538cba9c99c6706a608e91c567c7b530b751",
+    "source_approval": "configs/model_source_approval.json"
+  },
+  "dependency_packages": [
+    "torch",
+    "numpy",
+    "transformers",
+    "peft",
+    "accelerate",
+    "huggingface-hub",
+    "datasets",
+    "safetensors",
+    "matplotlib",
+    "rouge-score",
+    "psutil",
+    "ipykernel",
+    "pyarrow",
+    "wasmtime"
+  ],
+  "expected_versions": {
+    "torch": "2.8.0",
+    "numpy": "1.26.4",
+    "transformers": "5.23.0",
+    "peft": "0.21.3",
+    "accelerate": "1.15.0",
+    "datasets": "5.2.0",
+    "matplotlib": "3.10.9",
+    "rouge-score": "0.1.2",
+    "psutil": "6.0.0",
+    "ipykernel": "6.29.5",
+    "pyarrow": "24.0.0",
+    "wasmtime": "39.0.0"
+  },
+  "tokenization": {
+    "enable_thinking": true,
+    "educational_thinking": "native_and_helpy",
+    "padding": "right",
+    "preserve_thinking": true
+  },
+  "data": {
+    "source_audit_sample_size": 30,
+    "near_threshold": 0.82,
+    "category_caps": {},
+    "target_actual_training_min": 20000,
+    "target_actual_training_max": 30000,
+    "excluded_training_sources": [
+      "allenai/math_qa"
+    ],
+    "source_selection_rationale": {
+      "allenai/math_qa": "Acquired for comparison but excluded from training: fresh inspection found multiple incorrect intermediate calculations and inconsistent answer units, including IDs8132,5244,18741. Do not extrapolate a source-wide error rate from this small inspection. Prefer a smaller auditable mixture over knowingly using this source without comprehensive independent verification."
+    },
+    "excluded_source_strata": {
+      "openmath": {
+        "problem_source": [
+          "augmented_math"
+        ]
+      },
+      "numina": {
+        "source": [
+          "olympiads"
+        ]
+      }
+    },
+    "stratum_rationale": {
+      "openmath:augmented_math": "Full target inspection found mutually inconsistent axioms, missing second-question answers and invalid proof steps (5608,5578,3530,3925), all in augmented_math. Exclude this generated problem stratum rather than relying only on its expected_answer. Retain original MATH and grade-school strata subject to the same review.",
+      "numina:olympiads": "Inspection found answer leakage into prompts, malformed extracted final answers, answer-only supposed explanations and unclear time origins. Provider documentation itself notes parsing problems in the older olympiads stratum; retained source must contain complete explanations. Preserve all raw records and compare this choice transparently."
+    }
+  },
+  "lora": {
+    "r": 4,
+    "alpha": 8,
+    "dropout": 0.05,
+    "learning_rate": 3e-06,
+    "target_modules": [
+      "q_proj",
+      "v_proj"
+    ]
+  },
+  "loss": {
+    "replay_weight": 4.0,
+    "kl_weight": 0.1,
+    "temperature": 1.0,
+    "logit_chunk_tokens": 32,
+    "replay_weight_rationale": "Predeclared before baseline/pilots: native replay sources are much smaller than educational adaptation after quality/length filtering. Weight4 increases native supervised contribution without inflating unique dataset counts. Both pilots share this weight; only KL differs."
+  },
+  "training": {
+    "epochs": 2,
+    "max_epochs": 5,
+    "microbatch": 1,
+    "gradient_accumulation": 16,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.04,
+    "gradient_clip": 1.0,
+    "gradient_checkpointing": true,
+    "checkpoint_every_steps": 50,
+    "retention_every_steps": 100,
+    "periodic_retention_examples": 5,
+    "keep_recent_recovery": 3,
+    "early_stopping_patience": 1,
+    "minimum_loss_delta": 0.0001
+  },
+  "pilot": {
+    "principal_configurations": 2,
+    "training_examples": 512,
+    "validation_examples": 128,
+    "maximum_optimizer_updates": 64,
+    "study_id": "sampling_v2",
+    "sampling": "proportional_category_kind",
+    "minimum_per_bucket": 8,
+    "correction_rationale": "Correct equal-bucket oversampling of native replay. Preserve loss weights, optimizer, rank, seed, frozen data and evaluation; isolate pilot subset composition only. New study and fresh adapters, no failed-pilot weight continuation."
+  },
+  "smoke": {
+    "resume_tolerance": 1e-06,
+    "base_tolerance": 1e-06
+  },
+  "resources": {
+    "device_index": 0,
+    "precision": "bf16",
+    "minimum_free_vram_gib": 12,
+    "minimum_free_disk_gib": 12,
+    "maximum_pilot_configurations": 2
+  },
+  "generation": {
+    "do_sample": false,
+    "max_new_tokens": 1024,
+    "max_input_tokens": 1024
+  },
+  "evaluation": {
+    "categories": [
+      "mathematics",
+      "science",
+      "programming",
+      "reasoning",
+      "instruction"
+    ],
+    "development_suite": "data/test/development.jsonl",
+    "final_suite": "data/test/heldout.jsonl",
+    "protocol": "configs/acceptance_protocol.json",
+    "validation_generation_examples": 40,
+    "development_per_category": 8,
+    "final_per_category": 60
+  },
+  "code_validation": {
+    "enabled": true,
+    "backend": "wasi",
+    "fuel": 2000000000,
+    "timeout_seconds": 10
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "counts": {
+    "raw": 53712,
+    "reviewed_exclusions": 33,
+    "source_policy_excluded": 15000,
+    "source_stratum_excluded": 14473,
+    "exact_duplicates": 1271,
+    "invalid": 426,
+    "code_test_passed": 120,
+    "conflicting_prompts_removed": 0,
+    "retained": 22509,
+    "near_pairs_grouped": 298
+  },
+  "by_source": {
+    "openai/gsm8k": 7458,
+    "nvidia/OpenMathInstruct-2": 4437,
+    "AI-MO/NuminaMath-1.5": 9379,
+    "allenai/ai2_arc": 1117,
+    "google-research-datasets/mbpp": 118
+  },
+  "by_category": {
+    "mathematics": 21274,
+    "science": 1117,
+    "programming": 118
+  },
+  "algorithm": "number-masked 4-gram Jaccard on shared rare-gram candidates; threshold 0.82",
+  "limitations": "Lexical candidate generation misses semantic paraphrases; template masking can overgroup unrelated numbers. Review all flagged pairs and sample misses. No claim of complete semantic independence.",
+  "records_sha256": "4951da6847f6de2a7e424cd85e4042515a1c64f2559f136a0f24d9cfc0a6d3f4",
+  "eval_files": {
+    "data/test/development.jsonl": "19dde0cec1b12a4d877d8638c8662589da316b7c94f834bd14c6e762f3959ba1",
+    "data/test/heldout.jsonl": "7c55db8ce2fb2b9c975c5aa20e390c40b70a252d8f95246df8f574bfa79c4977"
+  }
+}

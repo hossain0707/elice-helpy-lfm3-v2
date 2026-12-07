@@ -1,0 +1,38 @@
+{
+  "semantic_review_complete": true,
+  "scored_records": 160,
+  "conditions": 4,
+  "ai_assisted": true,
+  "independent_human_review": false,
+  "heldout_evaluation_executed": false,
+  "verification": {
+    "checkpoint_file_hashes": 14,
+    "all_review_packets_exact_record_bound": true,
+    "changed_record_rejection_tests_passed": 4,
+    "unfinished_judgment_rejection_tests_passed": 4,
+    "notebook_nbformat_and_all_cell_syntax": "passed",
+    "completed_run_guard_executed_on_RunBox": "passed; no training",
+    "selected_checkpoint_changed_by_semantic_scores": false,
+    "training_or_inference_during_scoring": false
+  },
+  "results": {
+    "epoch1_native_correct": 36,
+    "epoch1_helpy_correct": 38,
+    "epoch2_native_correct": 35,
+    "epoch2_helpy_correct": 37,
+    "epoch2_native_explanation_correct": 30,
+    "epoch2_helpy_explanation_correct": 32,
+    "epoch2_helpy_raw_format_correct": 35,
+    "denominator_per_condition": 40,
+    "minimum_validation_loss_epoch": 2,
+    "capability_retention_passed": false,
+    "automatic_selection": "blocked by existing retention criterion"
+  },
+  "evidence": {
+    "reports/completed_epoch_scoring/semantic_results.json": "978dc1854b0e2dd8fee90e5687d33e9ade1cb120ed03207ed29e60a3a4c7bbcd",
+    "reports/completed_epoch_scoring/summary.csv": "7f4e34fc521aed45758aadfc2e5915b3662d8d69b5118374aad592a14a1109e5",
+    "reports/completed_epoch_scoring/per_question.csv": "f970eda0e40bef094ebc8fae556e13fc496ddcc17e4dfde345e68333fb057b64",
+    "reports/completed_epoch_scoring/SEMANTIC_REVIEW.md": "e06394af985082e0b6803aba8ac2be698e5c8970822953c6ca4bb129e45f51d5",
+    "Helpy_LFM3_V2_Fine_Tuning.ipynb": "1a2c8b5685c5b38bd6c4feff0e86693262323b7b15966185c522684048b90cd2"
+  }
+}
