@@ -1,0 +1,21 @@
+{
+  "mode": "fresh CPU REPORT process",
+  "code_cells_executed": 16,
+  "errors": 0,
+  "model_loaded": false,
+  "network_calls": 0,
+  "training_or_generation": false,
+  "notebook_outputs_rewritten": false,
+  "submission_directory_resolves_checkout": true,
+  "wall_seconds": 6.601210299995728,
+  "date_kst": "2026-12-08",
+  "notebook": "Elice_Helpy_LFM3_V2_MD_NAJMUL_HOSSAIN.ipynb",
+  "cells": 30,
+  "saved_outputs_and_counts_preserved": true,
+  "notebook_metadata_preserved": true,
+  "changed_code_positions_zero_based": [
+    0
+  ],
+  "private_original_preserved": true,
+  "scope": "Public organization, reader presentation, source-path and CPU evidence reporting; no new model experiment"
+}

@@ -1,12 +1,15 @@
-﻿# Helpy LFM3 V2
+# Helpy LFM3 V2
 
+[![CPU verification](https://github.com/hossain0707/elice-helpy-lfm3-v2/actions/workflows/verify.yml/badge.svg)](https://github.com/hossain0707/elice-helpy-lfm3-v2/actions/workflows/verify.yml)
 Retention-aware language-model adaptation, bounded ReAct tool use and reproducible educational evaluation—with explicit measurement of regressions and unsuccessful experiments.
 
-[Model adapter](https://huggingface.co/hossain0909/Elice-Helpy-LFM3-1.7B-LoRA-V2) · [Notebook](notebook/Elice_Helpy_LFM3_V2_MD_NAJMUL_HOSSAIN.ipynb) · [Research findings](research/FINDINGS.md) · [Reproduction](docs/REPRODUCIBILITY.md) · [Evidence inventory](docs/ARTIFACTS.md)
+**[Open the public submission notebook](submission/Elice_Helpy_LFM3_V2_MD_NAJMUL_HOSSAIN.ipynb)** · [Reader guide](submission/README.md) · [Model adapter](https://huggingface.co/hossain0909/Elice-Helpy-LFM3-1.7B-LoRA-V2) · [Research findings](research/FINDINGS.md) · [Reproduction](docs/REPRODUCIBILITY.md) · [Evidence inventory](docs/ARTIFACTS.md)
 
 Developed by **MD NAJMUL HOSSAIN** for the Elice AI Engineer (AX AI) assessment. This public repository contains the author's implementation and results. Issued assessment wording and candidate contact fields remain in the separate private submission worksheet. This is not an official Elice or Liquid AI product.
 
 ## Engineering contributions
+
+This is a follow-up to the [first LFM3 experiment](https://github.com/hossain0707/elice-helpy-learning-assistant-mini-project). It tests a different data mixture and retention objective; results across the two projects are not a controlled leaderboard comparison. The [8 December organization review](docs/PUBLIC_SUBMISSION_UPDATE_20261208.md) documents the public notebook move and preservation checks.
 
 - Pinned-source acquisition and conservative QA across six dataset candidates, with five sources retained for training.
 - Rank-4 LoRA with native capability replay, assistant-span supervision and frozen-base KL regularization.

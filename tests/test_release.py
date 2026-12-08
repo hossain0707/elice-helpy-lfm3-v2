@@ -81,8 +81,8 @@ class ReleaseTests(unittest.TestCase):
   proof=read_json(p);self.assertEqual(proof['default_code_cells'],16);self.assertEqual(proof['cell_errors'],0)
   self.assertEqual(proof['forward_calls'],0);self.assertEqual(proof['generate_calls'],0);self.assertFalse(proof['training']);self.assertTrue(proof['model_and_tokenizer_in_memory'])
  def test_public_notebook_if_present(self):
-  p=ROOT/'notebook'/'Elice_Helpy_LFM3_V2_MD_NAJMUL_HOSSAIN.ipynb'
-  if not p.exists():self.skipTest('Source foundation precedes the executed notebook commit')
+  p=ROOT/'submission'/'Elice_Helpy_LFM3_V2_MD_NAJMUL_HOSSAIN.ipynb'
+  self.assertTrue(p.is_file(),'Missing canonical public submission notebook')
   n=nbformat.read(p,as_version=4);nbformat.validate(n)
   for c in n.cells:
    if c.cell_type=='code':ast.parse(c.source)
